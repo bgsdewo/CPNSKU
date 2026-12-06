@@ -991,6 +991,996 @@
       ],
       "explanation": "Nilai 5: kreatif dan relevan dengan sasaran sehingga pesan kebangsaan benar-benar diterima.",
       "trick": "Tugas sosialisasi → materi yang RELEVAN, INTERAKTIF, dan sesuai SASARAN = nilai 5."
+    },
+    {
+      "id": "tkp-046",
+      "test": "TKP",
+      "subtopic": "pelayanan-publik",
+      "prompt": "Seorang warga datang ke loket Anda untuk mengurus layanan yang ternyata menjadi kewenangan unit lain. Anda…",
+      "options": [
+        "Menyampaikan bahwa layanan itu bukan urusan unit Anda",
+        "Menerima berkasnya terlebih dahulu dan berjanji meneruskannya bila sempat",
+        "Menyarankan warga itu bertanya ke meja informasi untuk mengetahui unit yang tepat",
+        "Menjelaskan unit yang berwenang beserta lokasi dan syaratnya, lalu memastikan ia paham alurnya",
+        "Menjelaskan bahwa layanan itu ditangani unit lain dan menunjukkan lokasinya"
+      ],
+      "scores": [
+        1,
+        2,
+        3,
+        5,
+        4
+      ],
+      "explanation": "Pelayanan prima tetap membantu walau bukan kewenangan sendiri: arahkan secara tuntas agar warga tidak bolak-balik. Menerima berkas di luar kewenangan menimbulkan ketidakpastian.",
+      "trick": "Skor tertinggi: membantu sampai tuntas tanpa melanggar kewenangan. Skor terendah: menolak tanpa solusi."
+    },
+    {
+      "id": "tkp-047",
+      "test": "TKP",
+      "subtopic": "pelayanan-publik",
+      "prompt": "Seorang pemohon menyampaikan keluhan bahwa petugas di unit Anda bersikap ketus kepadanya kemarin. Anda…",
+      "options": [
+        "Meminta maaf, mencatat keluhannya, dan meneruskannya ke atasan agar ditindaklanjuti serta dijadikan bahan perbaikan",
+        "Mendengarkan keluhannya lalu menyarankan ia menulisnya di kotak saran",
+        "Membela rekan Anda karena Anda yakin ia tidak bermaksud ketus",
+        "Meminta maaf atas nama unit dan berjanji menyampaikan keluhan itu kepada petugas yang bersangkutan",
+        "Menjelaskan bahwa petugas itu mungkin sedang lelah karena antrean panjang"
+      ],
+      "scores": [
+        5,
+        3,
+        1,
+        4,
+        2
+      ],
+      "explanation": "Keluhan adalah masukan untuk perbaikan layanan. Respons terbaik: empati, catat, tindak lanjuti lewat jalur resmi. Membela atau memaklumi rekan tidak menyelesaikan masalah.",
+      "trick": "Pada keluhan: empati + tindak lanjut sistematis > sekadar minta maaf > mengalihkan > membela diri/rekan."
+    },
+    {
+      "id": "tkp-048",
+      "test": "TKP",
+      "subtopic": "pelayanan-publik",
+      "prompt": "Standar waktu layanan di unit Anda adalah 3 hari kerja, tetapi berkas seorang pemohon belum selesai karena menunggu verifikasi unit lain. Pemohon menanyakan perkembangannya. Anda…",
+      "options": [
+        "Menjelaskan posisi berkas secara jujur, menghubungi unit terkait untuk mempercepat, dan memberi perkiraan waktu",
+        "Menjelaskan posisi berkas secara jujur dan meminta pemohon menunggu kabar berikutnya",
+        "Mengatakan berkas sudah selesai agar pemohon tenang, lalu menyelesaikannya diam-diam",
+        "Menyampaikan bahwa keterlambatan terjadi karena kesalahan unit lain",
+        "Meminta pemohon datang lagi minggu depan tanpa menjelaskan kendalanya"
+      ],
+      "scores": [
+        5,
+        4,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Transparansi dan proaktif mendorong penyelesaian adalah ciri pelayanan prima. Menyalahkan unit lain atau berbohong merusak kepercayaan.",
+      "trick": "Pilih opsi yang jujur + bertindak aktif. Berbohong demi menenangkan selalu skor terendah."
+    },
+    {
+      "id": "tkp-049",
+      "test": "TKP",
+      "subtopic": "pelayanan-publik",
+      "prompt": "Anda bertugas di layanan daring. Banyak warga lanjut usia kesulitan memakai aplikasi pendaftaran yang baru diluncurkan. Anda…",
+      "options": [
+        "Menyediakan pendampingan langsung bagi warga yang datang ke kantor",
+        "Meminta warga lansia menyesuaikan diri karena layanan kini wajib daring",
+        "Menyediakan pendampingan langsung dan panduan sederhana sambil mengusulkan perbaikan tampilan aplikasi",
+        "Membagikan tautan video tutorial penggunaan aplikasi kepada warga",
+        "Menyarankan warga lansia meminta bantuan anggota keluarga yang lebih muda"
+      ],
+      "scores": [
+        4,
+        1,
+        5,
+        3,
+        2
+      ],
+      "explanation": "Layanan publik harus inklusif. Solusi terbaik membantu sekarang (pendampingan) dan mencegah masalah berulang (perbaikan aplikasi). Memaksa menyesuaikan diri mengabaikan kelompok rentan.",
+      "trick": "Opsi terbaik sering menggabungkan solusi jangka pendek + jangka panjang."
+    },
+    {
+      "id": "tkp-050",
+      "test": "TKP",
+      "subtopic": "pelayanan-publik",
+      "prompt": "Saat jam istirahat, seorang warga datang dengan kebutuhan mendesak: surat keterangan untuk berobat ke luar kota esok pagi. Petugas lain sedang istirahat. Anda…",
+      "options": [
+        "Melayaninya sesuai prosedur karena kebutuhannya mendesak, lalu beristirahat setelahnya",
+        "Memeriksa kelengkapan berkasnya dan memintanya menunggu sebentar sampai jam layanan dibuka",
+        "Memintanya kembali setelah jam istirahat karena loket sedang tutup",
+        "Menyarankannya datang besok pagi lebih awal sebelum berangkat",
+        "Mencatat kebutuhannya dan memintanya kembali setelah jam istirahat"
+      ],
+      "scores": [
+        5,
+        4,
+        1,
+        2,
+        3
+      ],
+      "explanation": "ASN berorientasi pelayanan bersikap fleksibel untuk kebutuhan mendesak selama tetap sesuai prosedur. Menyuruh datang besok bisa membuat warga gagal berobat.",
+      "trick": "Pada kasus darurat warga, opsi \"layani sekarang sesuai prosedur\" mengalahkan opsi \"aturan jam layanan\" yang kaku."
+    },
+    {
+      "id": "tkp-051",
+      "test": "TKP",
+      "subtopic": "pelayanan-publik",
+      "prompt": "Seorang pemohon membawa persyaratan yang kurang satu dokumen, padahal ia datang dari tempat jauh. Anda…",
+      "options": [
+        "Menerima berkas tanpa dokumen itu karena kasihan ia datang dari jauh",
+        "Memintanya melengkapi dokumen dan datang kembali di lain hari",
+        "Menolak berkasnya karena persyaratan tidak lengkap",
+        "Menjelaskan dokumen yang kurang secara rinci agar ia tidak salah lagi saat datang berikutnya",
+        "Memeriksa apakah dokumen itu dapat dikirim menyusul secara elektronik sesuai aturan, dan memprosesnya bila dibolehkan"
+      ],
+      "scores": [
+        2,
+        3,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Cari solusi dalam koridor aturan (misalnya kiriman elektronik bila diperbolehkan). Menerima berkas tidak lengkap tanpa dasar melanggar prosedur, menolak tanpa solusi kurang melayani.",
+      "trick": "TKP tidak pernah memberi skor tinggi untuk melanggar aturan karena kasihan. Cari opsi \"fleksibel tetapi tetap sesuai aturan\"."
+    },
+    {
+      "id": "tkp-052",
+      "test": "TKP",
+      "subtopic": "pelayanan-publik",
+      "prompt": "Hasil survei kepuasan masyarakat menunjukkan nilai unit Anda menurun pada aspek kecepatan layanan. Anda…",
+      "options": [
+        "Menganggap wajar karena jumlah pemohon sedang meningkat",
+        "Menunggu arahan atasan tentang langkah yang perlu diambil",
+        "Mengajak rekan-rekan bekerja lebih cepat dalam melayani pemohon",
+        "Meragukan hasil survei karena respondennya sedikit",
+        "Menganalisis tahapan layanan yang paling lama dan mengusulkan perbaikan prosedur kepada atasan"
+      ],
+      "scores": [
+        2,
+        3,
+        4,
+        1,
+        5
+      ],
+      "explanation": "Survei kepuasan adalah bahan perbaikan. Langkah terbaik berbasis data: temukan titik lambat (bottleneck), lalu usulkan perbaikan. Meragukan survei adalah sikap defensif.",
+      "trick": "Masalah kinerja → pilih opsi analitis dan inisiatif perbaikan, bukan opsi pasif atau defensif."
+    },
+    {
+      "id": "tkp-053",
+      "test": "TKP",
+      "subtopic": "pelayanan-publik",
+      "prompt": "Seorang warga meminta informasi tentang persyaratan layanan yang sebenarnya sudah tercantum di situs web instansi. Anda…",
+      "options": [
+        "Memberikan alamat situs web instansi agar ia membacanya sendiri",
+        "Menjelaskan persyaratannya secara lengkap dengan ramah",
+        "Mengatakan bahwa informasi itu sudah ada di situs web",
+        "Menjelaskan persyaratannya dengan ramah dan menunjukkan letak informasi itu di situs agar ia bisa mengaksesnya lagi",
+        "Menegurnya karena tidak membaca informasi yang sudah tersedia"
+      ],
+      "scores": [
+        3,
+        4,
+        2,
+        5,
+        1
+      ],
+      "explanation": "Pelayanan prima: jawab kebutuhan saat itu dan berdayakan warga agar mandiri di kemudian hari. Menegur warga tidak sesuai etika pelayanan.",
+      "trick": "Bandingkan opsi yang mirip: yang menambahkan nilai (edukasi) mendapat skor lebih tinggi daripada sekadar menjawab."
+    },
+    {
+      "id": "tkp-054",
+      "test": "TKP",
+      "subtopic": "jejaring-kerja",
+      "prompt": "Anda ditugaskan mengintegrasikan data unit Anda dengan sistem milik instansi lain, tetapi Anda belum mengenal siapa pun di sana. Anda…",
+      "options": [
+        "Menunggu instansi tersebut menghubungi unit Anda terlebih dahulu",
+        "Menghubungi kontak resmi instansi tersebut, memperkenalkan diri, dan menyepakati mekanisme koordinasi teknis",
+        "Mengusulkan agar integrasi ditunda sampai ada pertemuan pimpinan",
+        "Meminta atasan mengirim surat resmi lalu menunggu balasan dari instansi tersebut",
+        "Mencari kenalan pribadi di instansi itu agar urusan lebih cepat"
+      ],
+      "scores": [
+        2,
+        5,
+        1,
+        4,
+        3
+      ],
+      "explanation": "Jejaring kerja yang baik bersifat proaktif dan melalui jalur resmi. Mengandalkan kenalan pribadi bisa melangkahi prosedur; menunggu atau menunda memperlambat pekerjaan.",
+      "trick": "Jejaring kerja: proaktif + jalur resmi + kesepakatan bersama. Pasif menunggu → skor rendah."
+    },
+    {
+      "id": "tkp-055",
+      "test": "TKP",
+      "subtopic": "jejaring-kerja",
+      "prompt": "Dalam proyek lintas unit, terjadi perbedaan pendapat tajam antara tim Anda dan tim lain tentang pembagian tugas. Anda…",
+      "options": [
+        "Mengerjakan bagian tim Anda saja tanpa memedulikan kesepakatan",
+        "Mengusulkan agar pembagian tugas ditentukan oleh pimpinan proyek",
+        "Mengajak kedua tim berdiskusi berdasarkan tujuan proyek dan kapasitas masing-masing untuk menyepakati pembagian",
+        "Mengalah dan menerima pembagian yang diusulkan tim lain agar tidak berkonflik",
+        "Mempertahankan usulan tim Anda karena tim Anda lebih memahami pekerjaan"
+      ],
+      "scores": [
+        1,
+        4,
+        5,
+        3,
+        2
+      ],
+      "explanation": "Konflik lintas tim diselesaikan dengan musyawarah berbasis tujuan bersama (win-win). Mengalah atau memaksakan kehendak bukan solusi terbaik; bekerja sendiri merusak kolaborasi.",
+      "trick": "Konflik → pilih musyawarah dengan dasar objektif. Mengalah total dan memaksakan diri sama-sama bukan skor tertinggi."
+    },
+    {
+      "id": "tkp-056",
+      "test": "TKP",
+      "subtopic": "jejaring-kerja",
+      "prompt": "Rekan dari kantor wilayah meminta bantuan Anda memahami aplikasi yang Anda kelola, padahal pekerjaan Anda sendiri sedang banyak. Anda…",
+      "options": [
+        "Menyarankannya bertanya kepada rekan lain yang tidak terlalu sibuk",
+        "Membantunya langsung saat itu juga walaupun pekerjaan Anda tertunda",
+        "Menyepakati waktu yang tepat untuk membantunya dan berbagi panduan agar ia bisa belajar lebih dulu",
+        "Mengirimkan manual aplikasi dan memintanya mempelajari sendiri",
+        "Menolak karena itu bukan tugas utama Anda"
+      ],
+      "scores": [
+        2,
+        4,
+        5,
+        3,
+        1
+      ],
+      "explanation": "Kolaboratif tanpa mengorbankan tanggung jawab sendiri: atur waktu dan berikan bahan belajar. Membantu saat itu juga baik, tetapi menunda tugas utama.",
+      "trick": "Opsi terbaik menyeimbangkan membantu orang lain dan tanggung jawab sendiri."
+    },
+    {
+      "id": "tkp-057",
+      "test": "TKP",
+      "subtopic": "jejaring-kerja",
+      "prompt": "Unit Anda dan unit lain sama-sama membutuhkan data kepegawaian, tetapi masing-masing mengumpulkannya sendiri sehingga datanya sering berbeda. Anda…",
+      "options": [
+        "Mengusulkan agar kedua unit saling bertukar data secara berkala",
+        "Mengirim data unit Anda ke unit lain agar mereka menyesuaikan",
+        "Tetap memakai data unit sendiri karena lebih dapat dipercaya",
+        "Membiarkannya karena itu tanggung jawab masing-masing unit",
+        "Mengusulkan satu sumber data bersama yang dikelola bersama, lengkap dengan kesepakatan pemutakhirannya"
+      ],
+      "scores": [
+        4,
+        3,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Prinsip Satu Data dan SPBE: data dikelola sekali, dipakai bersama (bagi pakai). Usulan sumber data bersama menyelesaikan akar masalah duplikasi.",
+      "trick": "Masalah duplikasi data/aplikasi → jawaban terbaik: integrasi atau bagi pakai, bukan jalan masing-masing."
+    },
+    {
+      "id": "tkp-058",
+      "test": "TKP",
+      "subtopic": "jejaring-kerja",
+      "prompt": "Anda mendapat kesempatan mengikuti forum komunitas praktisi SPBE dari berbagai instansi. Anda…",
+      "options": [
+        "Mengikuti forum dan mencatat praktik baik untuk diterapkan di unit Anda",
+        "Aktif berbagi praktik baik instansi Anda dan menjalin kontak untuk kolaborasi berikutnya",
+        "Mengikuti forum sekadar untuk memenuhi undangan",
+        "Tidak mengikuti forum karena tidak berkaitan langsung dengan tugas harian",
+        "Mengikuti forum bila tidak bertepatan dengan pekerjaan lain"
+      ],
+      "scores": [
+        4,
+        5,
+        2,
+        1,
+        3
+      ],
+      "explanation": "Jejaring kerja tumbuh dari keterlibatan aktif dan timbal balik (berbagi dan belajar). Sekadar hadir tanpa kontribusi bernilai lebih rendah.",
+      "trick": "Aktif + timbal balik > belajar pasif > hadir formalitas > tidak hadir."
+    },
+    {
+      "id": "tkp-059",
+      "test": "TKP",
+      "subtopic": "jejaring-kerja",
+      "prompt": "Seorang rekan dari unit lain sering meminta data kepada Anda secara mendadak melalui pesan pribadi pada malam hari. Anda…",
+      "options": [
+        "Meminta atasan Anda menegur rekan tersebut",
+        "Membalas pesannya keesokan harinya pada jam kerja",
+        "Tetap melayaninya setiap saat agar hubungan kerja tetap baik",
+        "Membantunya bila mendesak, lalu mengajaknya menyepakati mekanisme permintaan data yang terjadwal dan resmi",
+        "Mengabaikan pesannya karena di luar jam kerja"
+      ],
+      "scores": [
+        2,
+        3,
+        4,
+        5,
+        1
+      ],
+      "explanation": "Hubungan kerja yang sehat butuh tata kelola: tetap kooperatif, tetapi bangun mekanisme yang jelas. Selalu melayani tanpa batas tidak berkelanjutan; mengabaikan merusak hubungan.",
+      "trick": "Pilih opsi yang menjaga hubungan baik SEKALIGUS memperbaiki sistem kerjanya."
+    },
+    {
+      "id": "tkp-060",
+      "test": "TKP",
+      "subtopic": "jejaring-kerja",
+      "prompt": "Tim Anda berhasil menyelesaikan proyek berkat bantuan besar dari rekan unit lain. Dalam laporan kepada pimpinan, Anda…",
+      "options": [
+        "Menyampaikan terima kasih secara pribadi kepada rekan unit lain",
+        "Menonjolkan peran Anda sendiri agar dinilai baik oleh pimpinan",
+        "Melaporkan keberhasilan proyek sebagai hasil kerja tim Anda",
+        "Menyebutkan kontribusi rekan unit lain secara jelas dan menyampaikan terima kasih kepadanya",
+        "Menyebutkan bahwa proyek dikerjakan bersama beberapa pihak"
+      ],
+      "scores": [
+        4,
+        1,
+        2,
+        5,
+        3
+      ],
+      "explanation": "Mengakui kontribusi pihak lain secara terbuka memperkuat kepercayaan dan kerja sama di masa depan. Mengklaim hasil sendiri merusak jejaring kerja.",
+      "trick": "Apresiasi terbuka > apresiasi pribadi > penyebutan umum > klaim tim sendiri > klaim pribadi."
+    },
+    {
+      "id": "tkp-061",
+      "test": "TKP",
+      "subtopic": "sosial-budaya",
+      "prompt": "Anda ditempatkan di daerah yang adat istiadatnya sangat berbeda dengan daerah asal Anda. Anda…",
+      "options": [
+        "Menjalankan kebiasaan dari daerah asal karena tidak bertentangan dengan hukum",
+        "Mengusulkan agar adat setempat yang menghambat pekerjaan dihapus",
+        "Menghormati adat setempat walaupun belum sepenuhnya memahaminya",
+        "Bergaul terutama dengan sesama pendatang agar lebih nyaman",
+        "Mempelajari adat setempat, menghormatinya, dan aktif berinteraksi dengan masyarakat"
+      ],
+      "scores": [
+        2,
+        1,
+        4,
+        3,
+        5
+      ],
+      "explanation": "ASN harus mampu beradaptasi dan menghargai keberagaman. Aktif mempelajari dan menghormati adat setempat memudahkan penerimaan masyarakat.",
+      "trick": "Adaptasi budaya: aktif belajar + menghormati + berbaur. Menutup diri atau memaksakan budaya sendiri skor rendah."
+    },
+    {
+      "id": "tkp-062",
+      "test": "TKP",
+      "subtopic": "sosial-budaya",
+      "prompt": "Dalam rapat, rekan yang berasal dari daerah tertentu menyampaikan pendapat dengan nada tinggi. Beberapa peserta tersinggung. Anda…",
+      "options": [
+        "Diam saja dan menunggu rapat selesai",
+        "Ikut menanggapi dengan nada tinggi agar seimbang",
+        "Memahami bahwa gaya bicara dipengaruhi budaya, menanggapi isi pendapatnya, dan membantu menjernihkan suasana",
+        "Fokus pada isi pendapatnya tanpa mempersoalkan cara penyampaiannya",
+        "Meminta pimpinan rapat menegur cara bicaranya"
+      ],
+      "scores": [
+        2,
+        1,
+        5,
+        4,
+        3
+      ],
+      "explanation": "Kepekaan lintas budaya: pahami bahwa gaya komunikasi berbeda, fokus pada substansi, dan bantu menjaga harmoni. Membalas dengan nada tinggi memperkeruh suasana.",
+      "trick": "Bedakan GAYA dan ISI. Opsi terbaik memahami gaya, menanggapi isi, dan menjaga suasana."
+    },
+    {
+      "id": "tkp-063",
+      "test": "TKP",
+      "subtopic": "sosial-budaya",
+      "prompt": "Seorang rekan baru berasal dari luar Jawa dan sering menjadi bahan candaan karena logatnya. Anda…",
+      "options": [
+        "Tidak ikut tertawa dan mengajak rekan baru mengobrol agar ia nyaman",
+        "Diam saja karena candaan itu tidak bermaksud buruk",
+        "Ikut tertawa agar suasana kantor tetap cair",
+        "Mengingatkan rekan-rekan bahwa candaan itu tidak pantas dan mengajak rekan baru berbaur",
+        "Menyarankan rekan baru agar tidak terlalu memasukkan candaan itu ke hati"
+      ],
+      "scores": [
+        4,
+        2,
+        1,
+        5,
+        3
+      ],
+      "explanation": "Candaan yang merendahkan latar belakang daerah adalah bentuk diskriminasi halus. Sikap terbaik: menegur dengan baik dan merangkul yang menjadi sasaran.",
+      "trick": "Diskriminasi (sekecil apa pun) → tegur + rangkul korban. Ikut tertawa adalah skor terendah."
+    },
+    {
+      "id": "tkp-064",
+      "test": "TKP",
+      "subtopic": "sosial-budaya",
+      "prompt": "Masyarakat di wilayah kerja Anda menolak program digitalisasi layanan karena khawatir menghilangkan kebiasaan bertemu langsung dengan petugas. Anda…",
+      "options": [
+        "Menunda program sampai masyarakat siap",
+        "Berdialog dengan tokoh masyarakat dan menyediakan layanan daring berdampingan dengan layanan tatap muka",
+        "Tetap menjalankan program karena sudah menjadi kebijakan instansi",
+        "Melaporkan penolakan warga kepada atasan sebagai hambatan program",
+        "Menyosialisasikan manfaat layanan daring melalui pertemuan warga"
+      ],
+      "scores": [
+        3,
+        5,
+        2,
+        1,
+        4
+      ],
+      "explanation": "Program pemerintah berhasil bila memperhatikan nilai sosial masyarakat. Dialog dengan tokoh masyarakat dan transisi bertahap (hybrid) mengakomodasi kekhawatiran tanpa menghentikan program.",
+      "trick": "Penolakan budaya → dialog + solusi kompromi. Opsi \"paksakan\" dan \"tunda tanpa batas\" sama-sama kurang."
+    },
+    {
+      "id": "tkp-065",
+      "test": "TKP",
+      "subtopic": "sosial-budaya",
+      "prompt": "Kantor Anda akan mengadakan acara kebersamaan. Beberapa rekan tidak dapat mengonsumsi makanan tertentu karena alasan agama dan kesehatan. Sebagai panitia, Anda…",
+      "options": [
+        "Menanyakan kebutuhan semua peserta lebih dahulu dan menyediakan pilihan menu yang dapat dinikmati semua orang",
+        "Memilih menu yang disukai sebagian besar peserta",
+        "Menyediakan menu umum ditambah satu pilihan menu khusus",
+        "Meminta rekan yang berpantangan membawa makanan sendiri",
+        "Memakai menu yang biasa dipesan karena sudah menjadi kebiasaan"
+      ],
+      "scores": [
+        5,
+        3,
+        4,
+        2,
+        1
+      ],
+      "explanation": "Menghargai keberagaman berarti melibatkan dan mengakomodasi semua orang sejak perencanaan. Suara mayoritas tidak boleh meminggirkan kebutuhan minoritas.",
+      "trick": "Inklusif sejak awal (tanya dulu) > akomodasi sebagian > ikut mayoritas > membebani yang berbeda."
+    },
+    {
+      "id": "tkp-066",
+      "test": "TKP",
+      "subtopic": "sosial-budaya",
+      "prompt": "Anda melihat dua rekan kerja berbeda suku berselisih karena salah paham soal pembagian tugas, lalu mulai saling menyindir soal asal daerah. Anda…",
+      "options": [
+        "Mengingatkan keduanya agar tidak membawa isu asal daerah dalam perselisihan",
+        "Membela rekan yang berasal dari daerah yang sama dengan Anda",
+        "Menghindari keduanya agar tidak terlibat dalam masalah",
+        "Melaporkan perselisihan tersebut kepada atasan",
+        "Mengajak keduanya bicara dengan tenang, meluruskan pokok masalah tugas, dan mengingatkan agar tidak membawa isu asal daerah"
+      ],
+      "scores": [
+        4,
+        1,
+        2,
+        3,
+        5
+      ],
+      "explanation": "Konflik antarpribadi yang menyeret identitas suku berbahaya bagi harmoni. Sikap terbaik: mediasi, fokus ke masalah inti, dan tegaskan larangan menyinggung SARA.",
+      "trick": "Konflik + isu SARA → mediasi dan kembalikan ke pokok masalah. Berpihak berdasarkan kesamaan daerah adalah skor terendah."
+    },
+    {
+      "id": "tkp-067",
+      "test": "TKP",
+      "subtopic": "sosial-budaya",
+      "prompt": "Seorang warga penyandang disabilitas rungu datang ke kantor Anda dan kesulitan berkomunikasi dengan petugas. Anda…",
+      "options": [
+        "Menyarankannya datang kembali bersama keluarga",
+        "Berkomunikasi dengan tulisan agar kebutuhannya dapat dipahami",
+        "Meminta pendamping warga itu menjelaskan kebutuhannya",
+        "Berkomunikasi dengan tulisan atau gambar sambil mengusulkan agar kantor menyediakan juru bahasa isyarat",
+        "Menyerahkannya kepada petugas lain karena Anda tidak bisa bahasa isyarat"
+      ],
+      "scores": [
+        2,
+        4,
+        3,
+        5,
+        1
+      ],
+      "explanation": "Pelayanan inklusif menyesuaikan cara komunikasi dengan kebutuhan warga, lalu memperbaiki fasilitas agar layanan berikutnya lebih baik.",
+      "trick": "Disabilitas → adaptasi cara layanan sekarang + usulan perbaikan fasilitas."
+    },
+    {
+      "id": "tkp-068",
+      "test": "TKP",
+      "subtopic": "tik",
+      "prompt": "Unit Anda masih mengirim laporan bulanan melalui surel dengan lampiran berkas lembar kerja yang berbeda-beda formatnya. Anda…",
+      "options": [
+        "Membuat templat lembar kerja baku untuk dipakai semua pengirim laporan",
+        "Membiarkannya karena laporan tetap terkirim setiap bulan",
+        "Merancang templat baku dan formulir daring yang langsung terekap, lalu mengusulkannya kepada atasan",
+        "Merapikan semua lampiran secara manual setiap bulan",
+        "Meminta pengirim laporan lebih teliti dalam mengisi data"
+      ],
+      "scores": [
+        4,
+        1,
+        5,
+        3,
+        2
+      ],
+      "explanation": "Inisiatif digitalisasi yang menyelesaikan akar masalah (format berbeda) dan mengurangi pekerjaan manual bernilai paling tinggi. Merapikan manual hanya menambal gejala.",
+      "trick": "TIK di TKP: pilih opsi yang memanfaatkan teknologi untuk efisiensi dan diusulkan lewat jalur resmi."
+    },
+    {
+      "id": "tkp-069",
+      "test": "TKP",
+      "subtopic": "tik",
+      "prompt": "Anda menemukan bahwa kata sandi aplikasi kantor ditempel pada kertas di monitor beberapa rekan. Anda…",
+      "options": [
+        "Melaporkan kebiasaan itu kepada bagian TI",
+        "Mengingatkan rekan tentang risikonya dan mengusulkan sosialisasi keamanan serta pengelola kata sandi",
+        "Mencopot kertas-kertas itu diam-diam tanpa memberi tahu siapa pun",
+        "Membiarkannya karena ruangan kantor hanya diakses pegawai",
+        "Mengingatkan rekan-rekan agar menyimpan kata sandi dengan aman"
+      ],
+      "scores": [
+        3,
+        5,
+        2,
+        1,
+        4
+      ],
+      "explanation": "Keamanan informasi adalah tanggung jawab bersama. Mengingatkan dan mendorong solusi sistemik (sosialisasi, password manager) lebih baik daripada tindakan sepihak atau membiarkan.",
+      "trick": "Keamanan siber: edukasi + solusi sistemik > teguran saja > lapor saja > tindakan sepihak > membiarkan."
+    },
+    {
+      "id": "tkp-070",
+      "test": "TKP",
+      "subtopic": "tik",
+      "prompt": "Anda diminta membuat dasbor kinerja unit, tetapi belum pernah memakai perangkat lunak visualisasi data yang ditetapkan kantor. Anda…",
+      "options": [
+        "Meminta rekan yang menguasai perangkat lunak itu untuk membuatkannya",
+        "Menyampaikan kepada atasan bahwa tugas itu di luar kemampuan Anda",
+        "Mempelajarinya melalui dokumentasi dan pelatihan daring, lalu meminta masukan pengguna atas versi awal dasbor",
+        "Mempelajari perangkat lunak itu secukupnya untuk menyelesaikan tugas",
+        "Membuat tabel sederhana di lembar kerja sebagai pengganti dasbor"
+      ],
+      "scores": [
+        3,
+        1,
+        5,
+        4,
+        2
+      ],
+      "explanation": "Sikap adaptif terhadap teknologi: belajar mandiri dan iteratif dengan masukan pengguna. Melempar tugas atau menolak menunjukkan kurangnya kemauan belajar.",
+      "trick": "TKP menghargai kemauan belajar teknologi baru. \"Belajar + minta masukan\" > \"belajar secukupnya\" > \"minta dibuatkan\"."
+    },
+    {
+      "id": "tkp-071",
+      "test": "TKP",
+      "subtopic": "tik",
+      "prompt": "Seorang rekan mengunggah tangkapan layar aplikasi kepegawaian yang memuat NIK dan alamat pegawai ke grup percakapan umum. Anda…",
+      "options": [
+        "Menyampaikan kepada admin grup agar unggahan itu dihapus",
+        "Diam saja karena grup itu hanya berisi pegawai",
+        "Memintanya segera menghapus unggahan itu, menjelaskan aturan pelindungan data pribadi, dan melapor bila perlu",
+        "Menyimpan tangkapan layar itu sebagai bukti untuk dilaporkan nanti",
+        "Memintanya menghapus unggahan itu secara pribadi"
+      ],
+      "scores": [
+        3,
+        2,
+        5,
+        1,
+        4
+      ],
+      "explanation": "NIK dan alamat adalah data pribadi yang dilindungi UU 27/2022. Kebocoran harus segera dihentikan (hapus), disertai edukasi, dan dilaporkan sesuai prosedur insiden.",
+      "trick": "Data pribadi bocor → hentikan penyebaran segera. Menyimpan salinan justru ikut menyebarkan data."
+    },
+    {
+      "id": "tkp-072",
+      "test": "TKP",
+      "subtopic": "tik",
+      "prompt": "Server aplikasi layanan unit Anda sering lambat saat jam sibuk. Anda bukan pengelola server. Anda…",
+      "options": [
+        "Menyarankan pemohon mengakses aplikasi di luar jam sibuk",
+        "Mencatat waktu dan gejala gangguan, lalu melaporkannya ke pengelola TI melalui kanal resmi agar dapat dianalisis",
+        "Mencoba mengubah pengaturan server sendiri agar lebih cepat",
+        "Mengeluhkan lambatnya aplikasi di grup percakapan kantor",
+        "Melaporkan gangguan itu ke pengelola TI setiap kali terjadi"
+      ],
+      "scores": [
+        3,
+        5,
+        1,
+        2,
+        4
+      ],
+      "explanation": "Laporan yang disertai data (waktu, gejala) mempercepat penanganan oleh pihak yang berwenang. Mengubah server tanpa kewenangan berisiko dan melanggar tata kelola.",
+      "trick": "Gangguan TI di luar kewenangan → laporkan dengan data ke pihak berwenang. Bertindak di luar kewenangan = skor terendah."
+    },
+    {
+      "id": "tkp-073",
+      "test": "TKP",
+      "subtopic": "tik",
+      "prompt": "Instansi Anda mulai memakai tanda tangan elektronik tersertifikasi. Beberapa rekan senior masih ragu dan tetap mencetak dokumen untuk ditandatangani basah. Anda…",
+      "options": [
+        "Membantu mereka mencoba langsung, menjelaskan keabsahan hukumnya, dan menunjukkan efisiensinya",
+        "Membiarkan mereka karena tanda tangan basah juga masih sah",
+        "Menjelaskan bahwa tanda tangan elektronik tersertifikasi sah secara hukum",
+        "Membagikan panduan penggunaan tanda tangan elektronik di grup kantor",
+        "Melaporkan rekan senior itu kepada atasan karena tidak mengikuti kebijakan"
+      ],
+      "scores": [
+        5,
+        2,
+        4,
+        3,
+        1
+      ],
+      "explanation": "Perubahan digital berhasil dengan pendampingan yang sabar. Tanda tangan elektronik tersertifikasi memiliki kekuatan hukum (UU ITE). Melaporkan rekan tanpa membantu terlebih dahulu kurang tepat.",
+      "trick": "Adopsi teknologi oleh orang lain → dampingi + jelaskan manfaat. Sikap memaksa atau melaporkan bernilai rendah."
+    },
+    {
+      "id": "tkp-074",
+      "test": "TKP",
+      "subtopic": "tik",
+      "prompt": "Anda menerima pesan berisi berkas berekstensi .apk berjudul \"Undangan Rapat\" dari nomor tidak dikenal. Anda…",
+      "options": [
+        "Meneruskannya ke bagian TI agar mereka yang membukanya",
+        "Tidak membuka berkas itu dan langsung menghapusnya",
+        "Membuka berkas itu karena mungkin memang undangan rapat",
+        "Tidak membuka berkas itu, menghapusnya, dan mengingatkan rekan-rekan tentang modus penipuan tersebut",
+        "Menanyakan kepada pengirim maksud dari berkas tersebut"
+      ],
+      "scores": [
+        2,
+        4,
+        1,
+        5,
+        3
+      ],
+      "explanation": "Berkas .apk dari sumber tidak dikenal adalah modus pembobolan perangkat. Jangan dibuka, hapus, dan sebarkan kewaspadaan. Meneruskan berkas berbahaya ikut memperluas risiko.",
+      "trick": "Phishing/malware → jangan buka + hapus + edukasi. Opsi yang membuka atau meneruskan berkas adalah skor rendah."
+    },
+    {
+      "id": "tkp-075",
+      "test": "TKP",
+      "subtopic": "tik",
+      "prompt": "Atasan meminta Anda memilih aplikasi rapat daring untuk rapat internal yang membahas dokumen rahasia. Anda…",
+      "options": [
+        "Memilih aplikasi yang paling mudah digunakan semua peserta",
+        "Memilih aplikasi yang sudah biasa dipakai instansi pemerintah",
+        "Memilih aplikasi yang sesuai ketentuan keamanan instansi dan mengatur akses rapat secara terbatas",
+        "Menyerahkan pilihan aplikasi kepada masing-masing peserta",
+        "Memilih aplikasi gratis yang paling populer di masyarakat"
+      ],
+      "scores": [
+        3,
+        4,
+        5,
+        1,
+        2
+      ],
+      "explanation": "Untuk informasi rahasia, aspek keamanan dan kepatuhan pada ketentuan instansi diutamakan, termasuk pengaturan akses. Kemudahan dan popularitas bukan pertimbangan utama.",
+      "trick": "Data rahasia → keamanan & kepatuhan aturan lebih dulu, baru kemudahan."
+    },
+    {
+      "id": "tkp-076",
+      "test": "TKP",
+      "subtopic": "profesionalisme",
+      "prompt": "Anda diberi target menyelesaikan laporan dalam tiga hari, tetapi Anda memperkirakan butuh lima hari agar hasilnya akurat. Anda…",
+      "options": [
+        "Menyampaikan perkiraan itu kepada atasan sejak awal dan menawarkan prioritas bagian yang paling penting",
+        "Bekerja lembur agar laporan selesai tepat waktu dengan akurasi terjaga",
+        "Menyelesaikan laporan dalam tiga hari walaupun ada bagian yang belum akurat",
+        "Menyelesaikan dalam lima hari tanpa memberi tahu atasan",
+        "Meminta rekan lain membantu tanpa memberi tahu atasan"
+      ],
+      "scores": [
+        5,
+        4,
+        3,
+        1,
+        2
+      ],
+      "explanation": "Profesionalisme mencakup komunikasi yang jujur tentang kapasitas dan risiko sejak awal, serta menawarkan solusi. Diam-diam terlambat atau menyerahkan hasil yang tidak akurat merugikan organisasi.",
+      "trick": "Masalah tenggat → komunikasikan sejak awal + tawarkan solusi. Diam lalu terlambat = skor terendah."
+    },
+    {
+      "id": "tkp-077",
+      "test": "TKP",
+      "subtopic": "profesionalisme",
+      "prompt": "Anda dimutasi ke unit yang tugasnya jauh berbeda dari bidang keahlian Anda. Anda…",
+      "options": [
+        "Menerima dengan lapang dada, mempelajari tugas baru dengan cepat, dan memanfaatkan keahlian lama bila relevan",
+        "Bekerja seadanya karena tugas baru tidak sesuai minat Anda",
+        "Menerima mutasi dan mempelajari tugas baru sambil berjalan",
+        "Menerima mutasi sambil berharap segera dikembalikan ke unit lama",
+        "Meminta atasan meninjau ulang mutasi karena tidak sesuai keahlian Anda"
+      ],
+      "scores": [
+        5,
+        1,
+        4,
+        3,
+        2
+      ],
+      "explanation": "ASN harus siap ditempatkan di mana saja (loyal dan adaptif). Sikap terbaik: menerima, belajar cepat, dan membawa nilai tambah dari keahlian sebelumnya.",
+      "trick": "Mutasi/penugasan baru → terima + belajar + kontribusi. Bekerja setengah hati = skor terendah."
+    },
+    {
+      "id": "tkp-078",
+      "test": "TKP",
+      "subtopic": "profesionalisme",
+      "prompt": "Anda menemukan bahwa rekan setim memasukkan data yang keliru ke sistem, dan data itu akan dipakai untuk laporan pimpinan besok. Anda…",
+      "options": [
+        "Membiarkannya karena itu tanggung jawab rekan Anda",
+        "Memperbaiki data itu sendiri tanpa memberi tahu rekan tersebut",
+        "Memberi tahu rekan itu segera dan membantunya memperbaiki data sebelum laporan disusun",
+        "Memberi tahu rekan itu agar segera memperbaiki datanya",
+        "Melaporkan kekeliruan itu kepada atasan"
+      ],
+      "scores": [
+        1,
+        3,
+        5,
+        4,
+        2
+      ],
+      "explanation": "Tanggung jawab bersama atas kualitas hasil kerja tim: komunikasikan dan bantu perbaiki tepat waktu. Memperbaiki diam-diam menghilangkan kesempatan belajar dan jejak perubahan.",
+      "trick": "Kesalahan rekan → beri tahu + bantu memperbaiki. Membiarkan = skor terendah."
+    },
+    {
+      "id": "tkp-079",
+      "test": "TKP",
+      "subtopic": "profesionalisme",
+      "prompt": "Atasan memberi Anda tugas yang menurut Anda dapat dikerjakan dengan cara lebih efisien daripada cara yang ia instruksikan. Anda…",
+      "options": [
+        "Mengerjakan dengan cara Anda sendiri karena hasilnya akan sama",
+        "Menyampaikan usulan cara lain beserta alasannya, lalu mengikuti keputusan atasan",
+        "Mengerjakan sesuai instruksi lalu menyampaikan usulan untuk tugas berikutnya",
+        "Mengeluhkan instruksi atasan kepada rekan kerja",
+        "Mengerjakan sesuai instruksi tanpa menyampaikan usulan"
+      ],
+      "scores": [
+        2,
+        5,
+        4,
+        1,
+        3
+      ],
+      "explanation": "Profesional berarti berani memberi masukan konstruktif dengan alasan yang jelas sambil tetap menghormati keputusan atasan. Menyimpang dari instruksi tanpa izin tidak tepat.",
+      "trick": "Beda pendapat dengan atasan → usulkan dengan alasan, lalu patuhi keputusan."
+    },
+    {
+      "id": "tkp-080",
+      "test": "TKP",
+      "subtopic": "profesionalisme",
+      "prompt": "Rekan kerja meminta Anda mencantumkan namanya dalam laporan kegiatan yang tidak ia ikuti agar ia mendapat honor. Anda…",
+      "options": [
+        "Mencantumkan namanya karena ia sahabat Anda",
+        "Menolak dengan sopan, menjelaskan bahwa itu melanggar aturan, dan menyarankan ia ikut kegiatan berikutnya",
+        "Menolak dengan sopan karena itu melanggar aturan",
+        "Mencantumkan namanya tetapi tidak mencantumkannya dalam daftar penerima honor",
+        "Menyarankannya meminta izin kepada ketua panitia"
+      ],
+      "scores": [
+        1,
+        5,
+        4,
+        2,
+        3
+      ],
+      "explanation": "Mencantumkan nama orang yang tidak hadir adalah manipulasi laporan dan berpotensi merugikan keuangan negara. Menolak dengan sopan dan memberi alternatif yang benar adalah sikap terbaik.",
+      "trick": "Permintaan manipulasi dokumen → tolak. Opsi \"kompromi\" (dicantumkan sebagian) tetap pelanggaran."
+    },
+    {
+      "id": "tkp-081",
+      "test": "TKP",
+      "subtopic": "profesionalisme",
+      "prompt": "Anda ditunjuk menjadi ketua tim untuk pertama kalinya, sementara beberapa anggota tim lebih senior dari Anda. Anda…",
+      "options": [
+        "Menegaskan bahwa Anda ketua sehingga semua keputusan ada di tangan Anda",
+        "Meminta masukan anggota senior dalam setiap keputusan penting",
+        "Membagi tugas sesuai keinginan masing-masing anggota agar tidak ada konflik",
+        "Menyerahkan pengambilan keputusan kepada anggota yang paling senior",
+        "Mengajak tim menyusun rencana kerja bersama, menghargai pengalaman senior, dan tetap tegas pada target"
+      ],
+      "scores": [
+        1,
+        4,
+        3,
+        2,
+        5
+      ],
+      "explanation": "Kepemimpinan yang baik melibatkan tim, menghargai pengalaman, dan tetap bertanggung jawab atas pencapaian target. Menyerahkan kepemimpinan atau bersikap otoriter sama-sama kurang tepat.",
+      "trick": "Kepemimpinan: partisipatif + tegas pada tujuan. Pasif total dan otoriter sama-sama skor rendah."
+    },
+    {
+      "id": "tkp-082",
+      "test": "TKP",
+      "subtopic": "profesionalisme",
+      "prompt": "Pada akhir tahun, Anda menyadari ada kegiatan yang Anda tangani tidak mencapai target karena kesalahan perencanaan Anda. Anda…",
+      "options": [
+        "Melaporkan apa adanya kepada atasan, menganalisis penyebabnya, dan menyusun rencana perbaikan",
+        "Menyalahkan anggota tim yang kurang bekerja keras",
+        "Menyajikan data seolah-olah target hampir tercapai",
+        "Melaporkan apa adanya kepada atasan dan meminta maaf",
+        "Melaporkan bahwa target tidak tercapai karena keterbatasan anggaran"
+      ],
+      "scores": [
+        5,
+        1,
+        2,
+        4,
+        3
+      ],
+      "explanation": "Akuntabilitas berarti mengakui kesalahan, belajar dari penyebabnya, dan memperbaikinya. Mencari alasan eksternal, memoles data, atau menyalahkan orang lain merusak integritas.",
+      "trick": "Kesalahan sendiri → akui + analisis + perbaiki. Memanipulasi data/menyalahkan orang lain = skor terendah."
+    },
+    {
+      "id": "tkp-083",
+      "test": "TKP",
+      "subtopic": "profesionalisme",
+      "prompt": "Anda sedang mengerjakan tugas penting ketika rekan mengajak Anda mengobrol lama di jam kerja. Anda…",
+      "options": [
+        "Mengobrol bersamanya lalu lembur untuk mengejar pekerjaan",
+        "Mengobrol bersamanya karena menjaga hubungan baik lebih penting",
+        "Menanggapinya sebentar lalu kembali bekerja",
+        "Menyampaikan dengan ramah bahwa Anda sedang mengejar tenggat dan mengajaknya mengobrol saat istirahat",
+        "Mendengarkan sambil tetap mengetik pekerjaan Anda"
+      ],
+      "scores": [
+        2,
+        1,
+        4,
+        5,
+        3
+      ],
+      "explanation": "Profesional berarti fokus pada tugas di jam kerja sambil tetap menjaga hubungan baik. Komunikasi asertif yang ramah adalah solusi terbaik.",
+      "trick": "Gangguan di jam kerja → asertif dan ramah, tawarkan waktu lain."
+    },
+    {
+      "id": "tkp-084",
+      "test": "TKP",
+      "subtopic": "anti-radikalisme",
+      "prompt": "Anda menerima pesan berantai yang mengajak warga tidak mengakui hasil pemilu dan menggunakan kekerasan. Anda…",
+      "options": [
+        "Menanyakan kepada pengirim sumber informasi pesan tersebut",
+        "Tidak meneruskannya dan mengingatkan pengirim agar tidak menyebarkan pesan seperti itu",
+        "Tidak meneruskannya, mengingatkan pengirim, dan melaporkannya melalui kanal aduan konten resmi",
+        "Tidak meneruskannya dan menghapus pesan tersebut",
+        "Meneruskannya ke grup lain agar orang waspada"
+      ],
+      "scores": [
+        2,
+        4,
+        5,
+        3,
+        1
+      ],
+      "explanation": "Ajakan kekerasan dan menolak hasil pemilu secara inkonstitusional harus dihentikan penyebarannya dan dilaporkan. Meneruskan \"agar waspada\" tetap ikut menyebarkan.",
+      "trick": "Konten provokatif → stop + ingatkan + laporkan. \"Meneruskan agar waspada\" adalah jebakan."
+    },
+    {
+      "id": "tkp-085",
+      "test": "TKP",
+      "subtopic": "anti-radikalisme",
+      "prompt": "Seorang rekan mengajak Anda mengikuti kajian yang menyebut sistem demokrasi Pancasila haram dan harus diganti. Anda…",
+      "options": [
+        "Menolak ajakan itu dengan alasan sedang sibuk",
+        "Mengikuti sekali untuk mengetahui isinya",
+        "Menolak dengan baik, menjelaskan bahwa Pancasila adalah kesepakatan bangsa, dan melaporkan bila ia mengajak pegawai lain",
+        "Mengikuti kajian itu karena kebebasan berpendapat dijamin",
+        "Menolak ajakan itu dan menjelaskan bahwa Pancasila adalah kesepakatan bangsa"
+      ],
+      "scores": [
+        3,
+        2,
+        5,
+        1,
+        4
+      ],
+      "explanation": "ASN wajib setia kepada Pancasila dan UUD 1945. Ajaran yang ingin mengganti dasar negara harus ditolak, diluruskan, dan dilaporkan bila menyebar.",
+      "trick": "Ajakan anti-Pancasila → tolak + luruskan + laporkan. Alasan \"sibuk\" menghindar tanpa sikap tegas."
+    },
+    {
+      "id": "tkp-086",
+      "test": "TKP",
+      "subtopic": "anti-radikalisme",
+      "prompt": "Di lingkungan rumah Anda, ada kelompok warga yang melarang pendirian rumah ibadah agama lain walaupun izinnya sudah lengkap. Anda…",
+      "options": [
+        "Tidak ikut campur karena itu urusan kelompok warga tersebut",
+        "Menyerahkan penyelesaiannya kepada pemerintah daerah",
+        "Ikut menolak agar tidak dikucilkan oleh warga sekitar",
+        "Menyampaikan pendapat dalam rapat warga bahwa hak beribadah dijamin konstitusi",
+        "Mengajak tokoh masyarakat berdialog tentang hak beribadah yang dijamin konstitusi dan mendukung penyelesaian damai"
+      ],
+      "scores": [
+        2,
+        3,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Kebebasan beragama dan beribadah dijamin Pasal 29 ayat (2) UUD NRI 1945. Sikap terbaik: berperan aktif dan damai mendorong toleransi melalui dialog.",
+      "trick": "Intoleransi → aktif mendorong dialog damai berdasarkan konstitusi. Ikut menolak = skor terendah."
+    },
+    {
+      "id": "tkp-087",
+      "test": "TKP",
+      "subtopic": "anti-radikalisme",
+      "prompt": "Sebuah akun anonim mengirimi Anda pesan pribadi berisi tawaran bergabung dengan kelompok yang berjuang \"mendirikan negara baru\" dengan imbalan uang. Anda…",
+      "options": [
+        "Menanyakan lebih jauh tentang kelompok itu karena penasaran",
+        "Mengabaikan pesan itu tanpa membalas",
+        "Mempertimbangkan tawaran itu karena imbalannya besar",
+        "Menolak, menyimpan bukti pesan, dan melaporkannya kepada pihak berwenang",
+        "Menolak dan memblokir akun tersebut"
+      ],
+      "scores": [
+        2,
+        3,
+        1,
+        5,
+        4
+      ],
+      "explanation": "Ajakan makar dan perekrutan kelompok radikal adalah ancaman serius. Menyimpan bukti dan melapor membantu aparat mencegah perekrutan orang lain.",
+      "trick": "Perekrutan radikal → tolak + simpan bukti + laporkan. Sekadar blokir mencegah diri sendiri, tidak mencegah orang lain."
+    },
+    {
+      "id": "tkp-088",
+      "test": "TKP",
+      "subtopic": "anti-radikalisme",
+      "prompt": "Anda diminta mengisi kegiatan pelatihan dasar CPNS tentang wawasan kebangsaan. Peserta tampak bosan dengan materi ceramah. Anda…",
+      "options": [
+        "Mempersingkat materi agar peserta tidak semakin bosan",
+        "Membiarkan peserta mengerjakan hal lain asalkan tidak mengganggu",
+        "Menambahkan video pendek tentang sejarah perjuangan bangsa di sela ceramah",
+        "Tetap menyampaikan materi sesuai bahan yang sudah disiapkan",
+        "Memakai studi kasus, diskusi kelompok, dan contoh nyata dari media sosial agar peserta terlibat aktif"
+      ],
+      "scores": [
+        3,
+        1,
+        4,
+        2,
+        5
+      ],
+      "explanation": "Penanaman nilai kebangsaan efektif bila peserta terlibat aktif dan materi relevan dengan kehidupan nyata, termasuk tantangan radikalisme di ruang digital.",
+      "trick": "Sosialisasi nilai → metode partisipatif dan kontekstual mendapat skor tertinggi."
+    },
+    {
+      "id": "tkp-089",
+      "test": "TKP",
+      "subtopic": "anti-radikalisme",
+      "prompt": "Seorang pegawai muda di unit Anda mulai menutup diri, menolak berinteraksi dengan rekan berbeda keyakinan, dan sering membagikan konten bermuatan kebencian. Anda…",
+      "options": [
+        "Membiarkannya karena itu hak pribadinya",
+        "Melaporkan perubahan perilakunya kepada atasan",
+        "Menjaga jarak darinya agar tidak terpengaruh",
+        "Mendekatinya secara personal dan mengajaknya berdialog",
+        "Mendekatinya secara personal, mengajaknya berdialog, dan berkoordinasi dengan atasan untuk pembinaan"
+      ],
+      "scores": [
+        1,
+        3,
+        2,
+        4,
+        5
+      ],
+      "explanation": "Tanda-tanda awal paparan radikalisme perlu dicegah dengan pendekatan humanis (dialog) dan pembinaan melalui jalur organisasi. Menjauhi atau membiarkan justru memperparah keterasingannya.",
+      "trick": "Gejala radikalisme pada rekan → rangkul + dialog + pembinaan resmi. Menjauhi/membiarkan = skor rendah."
+    },
+    {
+      "id": "tkp-090",
+      "test": "TKP",
+      "subtopic": "anti-radikalisme",
+      "prompt": "Dalam diskusi daring, seseorang berpendapat bahwa kekerasan dibenarkan untuk membela keyakinan kelompoknya. Banyak orang menyetujuinya. Anda…",
+      "options": [
+        "Membalas dengan kata-kata kasar agar mereka sadar",
+        "Keluar dari diskusi daring tersebut",
+        "Menyampaikan pandangan tandingan secara santun bahwa kekerasan tidak dapat dibenarkan",
+        "Melaporkan konten tersebut tanpa ikut berkomentar",
+        "Menyampaikan pandangan tandingan secara santun dengan dasar hukum dan nilai kemanusiaan, lalu melaporkan konten yang menghasut"
+      ],
+      "scores": [
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "explanation": "Melawan narasi kekerasan dengan kontra-narasi yang santun dan berdasar, serta melaporkan konten hasutan, adalah peran aktif warga dalam pencegahan radikalisme.",
+      "trick": "Narasi kekerasan → kontra-narasi santun + laporkan. Membalas kasar memperkeruh dan bernilai rendah."
     }
   ]
 }

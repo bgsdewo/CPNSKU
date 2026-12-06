@@ -91,15 +91,16 @@ scripts/validate-content.ts
 - Subtopik: lihat `subtopics.json` (TWK: nasionalisme, integritas, bela-negara, pilar-negara, bahasa-indonesia; TIU: analogi, silogisme, analitis, deret, aritmetika, perbandingan, figural; TKP: pelayanan-publik, jejaring-kerja, sosial-budaya, tik, profesionalisme, anti-radikalisme; SKB: konsep-spbe, tata-kelola, manajemen-spbe, layanan-aplikasi, data, keamanan, evaluasi, tata-kelola-ti, kemenkum).
 - Saat menambah soal: sebar letak jawaban benar merata di A–E.
 
-## Progres (per 6 Des 2026)
+## Progres (per 6 Des 2026, sesi 2)
 
 - [x] Repo dibuat & tersambung, commit pertama README di `main`.
 - [x] Scaffold Vite/React/TS/Tailwind/PWA + workflow GitHub Pages.
 - [x] Mesin CAT, penilaian, cek ambang batas, evaluasi, pembahasan + trik, latihan per topik, buku kesalahan, riwayat + grafik.
-- [x] Bank soal: TWK 30, TIU 35 (6 figural SVG), TKP 45, SKB 30 → Try Out SKD 01 lengkap + SKB Mini 01.
-- [ ] Cek tampilan di HP (screenshot 390px) dan perbaiki UI bila perlu.
-- [ ] Aktifkan GitHub Pages (Settings → Pages → Source: GitHub Actions).
-- [ ] Tambah paket SKD 02, 03 (bank soal baru, id lanjut: twk-031, tiu-036, tkp-046).
+- [x] Bank soal: TWK 60, TIU 70 (10 figural SVG), TKP 90, SKB 30 → Try Out SKD 01 & 02 + SKB Mini 01.
+- [x] Cek tampilan di HP (screenshot 390px): footer ujian muat, meta kartu paket rapi, ikon hapus di riwayat, Esc menutup modal.
+- [ ] Aktifkan GitHub Pages (Settings → Pages → Source: GitHub Actions) — harus manual oleh pemilik repo (API Pages tidak bisa diakses dari sesi Claude). Workflow deploy jalan saat push ke `main`.
+- [x] Try Out SKD 02 (twk-031–060, tiu-036–070 termasuk 4 figural, tkp-046–090) → `paket/skd-02.json`.
+- [ ] Tambah paket SKD 03 (id lanjut: twk-061, tiu-071, tkp-091). Catatan: di TKP usahakan opsi terbaik tidak selalu yang terpanjang.
 - [ ] Perbanyak SKB SPBE sampai paket penuh 100 soal / 90 menit (Perpres 95/2018, Perpres 132/2022 Arsitektur SPBE Nasional, PermenPANRB 59/2020 evaluasi, PermenPANRB 5/2020 manajemen risiko, Perpres 39/2019 SDI, Perpres 82/2023, UU 27/2022 PDP, COBIT/ITIL/TOGAF, keamanan, basis data, Kemenkum).
 - [ ] Ide berikutnya: mode tanpa timer, acak urutan soal/opsi per percobaan, ekspor/impor riwayat (JSON).
 
