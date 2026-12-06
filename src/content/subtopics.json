@@ -1,0 +1,37 @@
+{
+  "TWK": {
+    "nasionalisme": "Nasionalisme",
+    "integritas": "Integritas",
+    "bela-negara": "Bela Negara",
+    "pilar-negara": "Pilar Negara (Pancasila, UUD, NKRI, Bhinneka)",
+    "bahasa-indonesia": "Bahasa Indonesia"
+  },
+  "TIU": {
+    "analogi": "Analogi",
+    "silogisme": "Silogisme",
+    "analitis": "Penalaran Analitis",
+    "deret": "Deret Angka & Huruf",
+    "aritmetika": "Aritmetika & Soal Cerita",
+    "perbandingan": "Perbandingan",
+    "figural": "Figural (Gambar)"
+  },
+  "TKP": {
+    "pelayanan-publik": "Pelayanan Publik",
+    "jejaring-kerja": "Jejaring Kerja",
+    "sosial-budaya": "Sosial Budaya",
+    "tik": "Teknologi Informasi & Komunikasi",
+    "profesionalisme": "Profesionalisme",
+    "anti-radikalisme": "Anti Radikalisme"
+  },
+  "SKB": {
+    "konsep-spbe": "Konsep & Prinsip SPBE",
+    "tata-kelola": "Tata Kelola SPBE",
+    "manajemen-spbe": "Manajemen SPBE",
+    "layanan-aplikasi": "Layanan & Aplikasi SPBE",
+    "data": "Data & Satu Data Indonesia",
+    "keamanan": "Keamanan Informasi & PDP",
+    "evaluasi": "Evaluasi SPBE",
+    "tata-kelola-ti": "Tata Kelola & Proyek TI",
+    "kemenkum": "Kementerian Hukum"
+  }
+}

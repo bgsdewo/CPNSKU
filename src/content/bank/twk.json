@@ -1,0 +1,486 @@
+{
+  "test": "TWK",
+  "title": "Bank Soal TWK",
+  "questions": [
+    {
+      "id": "twk-001",
+      "test": "TWK",
+      "subtopic": "nasionalisme",
+      "prompt": "Di tengah maraknya produk impor murah di marketplace, sekelompok mahasiswa membuat gerakan \"Bangga Buatan Indonesia\" dan membantu UMKM lokal memasarkan produknya secara daring agar mampu bersaing. Sikap tersebut paling tepat mencerminkan…",
+      "options": [
+        "Nasionalisme yang tidak menolak globalisasi, tetapi memperkuat daya saing bangsa",
+        "Primordialisme karena mengutamakan kelompok sendiri",
+        "Proteksionisme yang menolak seluruh produk asing",
+        "Chauvinisme karena mengagungkan produk bangsa sendiri",
+        "Etnosentrisme karena menilai budaya lain lebih rendah"
+      ],
+      "answer": 0,
+      "explanation": "Gerakan itu tidak melarang atau merendahkan produk asing, tetapi membuat produk lokal mampu bersaing. Itulah nasionalisme yang sehat di era globalisasi.\n\nChauvinisme = menganggap bangsa sendiri paling unggul dan merendahkan bangsa lain. Proteksionisme = kebijakan menutup diri dari produk asing. Primordialisme = mengutamakan ikatan suku/daerah/kelompok. Etnosentrisme = menilai budaya lain dengan ukuran budaya sendiri.",
+      "trick": "Soal \"sikap mencerminkan…\" di TWK hampir selalu menguji perbedaan istilah. Cari kata kunci tindakan: \"membantu bersaing\" = positif dan terbuka → nasionalisme. Opsi yang berisi kata \"menolak seluruh\" atau \"merendahkan\" biasanya jebakan."
+    },
+    {
+      "id": "twk-002",
+      "test": "TWK",
+      "subtopic": "nasionalisme",
+      "prompt": "Setelah timnas kalah, seorang suporter membuat unggahan yang menghina bangsa lawan dan menyebut bangsanya sendiri sebagai bangsa paling unggul di dunia. Sikap tersebut termasuk…",
+      "options": [
+        "Patriotisme",
+        "Internasionalisme",
+        "Nasionalisme Pancasila",
+        "Kosmopolitanisme",
+        "Chauvinisme"
+      ],
+      "answer": 4,
+      "explanation": "Chauvinisme adalah rasa cinta tanah air yang berlebihan sehingga menganggap bangsa sendiri paling unggul dan merendahkan bangsa lain. Nasionalisme Pancasila justru menghormati bangsa lain (sila ke-2: kemanusiaan yang adil dan beradab).",
+      "trick": "Kata kunci \"paling unggul\" + \"menghina bangsa lain\" = chauvinisme. Kosmopolitanisme = merasa warga dunia, kebalikannya."
+    },
+    {
+      "id": "twk-003",
+      "test": "TWK",
+      "subtopic": "nasionalisme",
+      "prompt": "Butir ketiga Sumpah Pemuda 28 Oktober 1928 yang tepat adalah…",
+      "options": [
+        "Kami poetra dan poetri Indonesia, mengakoe berbahasa jang satoe, bahasa Indonesia",
+        "Kami poetra dan poetri Indonesia, mendjoendjoeng bangsa persatoean, bangsa Indonesia",
+        "Kami poetra dan poetri Indonesia, mengakoe berbangsa jang satoe, bangsa Indonesia",
+        "Kami poetra dan poetri Indonesia, mengakoe bertoempah darah jang satoe, tanah Indonesia",
+        "Kami poetra dan poetri Indonesia, mendjoendjoeng bahasa persatoean, bahasa Indonesia"
+      ],
+      "answer": 4,
+      "explanation": "Butir ketiga berbunyi \"menjunjung bahasa persatuan, bahasa Indonesia\". Bukan \"mengaku berbahasa satu\", karena para pemuda tetap menghargai bahasa daerah; bahasa Indonesia dijunjung sebagai bahasa persatuan.\n\nButir pertama: bertumpah darah yang satu, tanah Indonesia. Butir kedua: berbangsa yang satu, bangsa Indonesia.",
+      "trick": "Jebakan klasik: \"berbahasa satu\". Ingat urutannya: TANAH AIR → BANGSA → BAHASA, dan hanya butir bahasa yang memakai kata \"menjunjung\"."
+    },
+    {
+      "id": "twk-004",
+      "test": "TWK",
+      "subtopic": "nasionalisme",
+      "prompt": "Hari Kebangkitan Nasional yang diperingati setiap 20 Mei merujuk pada berdirinya organisasi…",
+      "options": [
+        "Sarekat Islam (1912)",
+        "Budi Utomo (1908)",
+        "Indische Partij (1912)",
+        "Taman Siswa (1922)",
+        "Perhimpunan Indonesia (1925)"
+      ],
+      "answer": 1,
+      "explanation": "Budi Utomo berdiri 20 Mei 1908 dan dianggap sebagai organisasi pergerakan modern pertama, sehingga tanggal berdirinya diperingati sebagai Hari Kebangkitan Nasional.",
+      "trick": "Hafalkan pasangan tanggal penting: 20 Mei 1908 Budi Utomo (Harkitnas), 28 Oktober 1928 Sumpah Pemuda, 1 Juni 1945 Hari Lahir Pancasila, 18 Agustus 1945 pengesahan UUD & Pancasila."
+    },
+    {
+      "id": "twk-005",
+      "test": "TWK",
+      "subtopic": "nasionalisme",
+      "prompt": "Seorang ASN aktif di media sosial. Wujud nasionalisme yang paling tepat ia lakukan di ruang digital adalah…",
+      "options": [
+        "Membalas setiap kritik terhadap pemerintah dengan komentar keras",
+        "Hanya mengikuti akun-akun resmi tanpa pernah membagikan apa pun",
+        "Mengganti foto profil dengan bendera merah putih setiap bulan Agustus",
+        "Melaporkan semua akun asing yang mengomentari Indonesia",
+        "Membagikan informasi yang terverifikasi, mempromosikan potensi daerah, dan meluruskan hoaks yang memecah belah"
+      ],
+      "answer": 4,
+      "explanation": "Nasionalisme di era digital diwujudkan secara aktif dan bertanggung jawab: menjaga persatuan (melawan hoaks), membangun citra positif bangsa, dan memakai informasi yang benar. Membalas kritik dengan keras tidak mencerminkan etika ASN; memasang bendera hanya simbolis.",
+      "trick": "Di TWK, pilih opsi yang AKTIF + KONSTRUKTIF + MENJAGA PERSATUAN. Opsi yang hanya simbolis atau pasif biasanya bukan jawaban terbaik."
+    },
+    {
+      "id": "twk-006",
+      "test": "TWK",
+      "subtopic": "nasionalisme",
+      "prompt": "Semboyan pendidikan Ki Hajar Dewantara \"tut wuri handayani\" bermakna…",
+      "options": [
+        "Di depan memberi teladan",
+        "Belajar sepanjang hayat",
+        "Bersatu kita teguh, bercerai kita runtuh",
+        "Di belakang memberi dorongan",
+        "Di tengah membangun semangat"
+      ],
+      "answer": 3,
+      "explanation": "Semboyan lengkapnya: \"Ing ngarsa sung tuladha\" (di depan memberi teladan), \"ing madya mangun karsa\" (di tengah membangun semangat), \"tut wuri handayani\" (di belakang memberi dorongan). \"Tut wuri handayani\" menjadi semboyan Kementerian Pendidikan.",
+      "trick": "Urutan posisi: NGARSA = depan, MADYA = tengah, TUT WURI = belakang. Dua opsi pengecoh biasanya diambil dari dua bagian lain semboyan."
+    },
+    {
+      "id": "twk-007",
+      "test": "TWK",
+      "subtopic": "integritas",
+      "prompt": "Setelah proyek selesai, seorang ASN panitia pengadaan menerima bingkisan dari perusahaan rekanan sebagai \"ucapan terima kasih\". Tindakan yang paling tepat adalah…",
+      "options": [
+        "Menerimanya karena proyek sudah selesai sehingga tidak memengaruhi keputusan",
+        "Membagikannya rata ke seluruh anggota tim",
+        "Menyimpannya dan mengembalikannya setelah satu tahun",
+        "Menolaknya, atau jika terpaksa diterima, melaporkannya sebagai gratifikasi kepada KPK paling lambat 30 hari kerja",
+        "Menerimanya asalkan nilainya kecil"
+      ],
+      "answer": 3,
+      "explanation": "Pemberian kepada ASN yang berhubungan dengan jabatan dan berlawanan dengan kewajibannya termasuk gratifikasi (UU Tipikor). Penerima wajib melaporkannya kepada KPK paling lambat 30 hari kerja sejak diterima. Waktu pemberian (sebelum/sesudah proyek) tidak menghapus unsur gratifikasi.",
+      "trick": "Kata kunci \"rekanan/pihak yang berurusan dengan jabatan\" + \"hadiah\" = gratifikasi → TOLAK atau LAPOR KPK 30 HARI KERJA. Opsi \"asal kecil\" dan \"sudah selesai\" adalah jebakan."
+    },
+    {
+      "id": "twk-008",
+      "test": "TWK",
+      "subtopic": "integritas",
+      "prompt": "Anda ditunjuk sebagai anggota panitia penilai seleksi pegawai. Ternyata adik kandung Anda ikut mendaftar. Sikap yang paling tepat adalah…",
+      "options": [
+        "Meminta adik Anda mundur dari seleksi",
+        "Merahasiakan hubungan keluarga agar proses tidak terganggu",
+        "Menilai berkas adik Anda dengan standar yang lebih ketat agar tidak dicurigai",
+        "Menyampaikan adanya konflik kepentingan kepada atasan dan tidak ikut menilai berkas adik Anda",
+        "Tetap menilai karena Anda yakin bisa bersikap objektif"
+      ],
+      "answer": 3,
+      "explanation": "Ini konflik kepentingan. Langkah yang benar adalah mengungkapkannya (disclosure) kepada atasan dan menarik diri dari penilaian yang terkait. Adik Anda tetap berhak mendaftar; yang diatur adalah posisi Anda sebagai penilai. Menilai lebih ketat juga tidak objektif.",
+      "trick": "Pola soal konflik kepentingan: jawaban terbaik = LAPORKAN/UNGKAPKAN + TARIK DIRI dari keputusan terkait. Jangan pilih opsi yang merugikan hak orang lain."
+    },
+    {
+      "id": "twk-009",
+      "test": "TWK",
+      "subtopic": "integritas",
+      "prompt": "Nilai dasar ASN \"BerAKHLAK\" terdiri atas berorientasi pelayanan, akuntabel, kompeten, harmonis, loyal, adaptif, dan kolaboratif. Yang BUKAN merupakan nilai dasar BerAKHLAK adalah…",
+      "options": [
+        "Harmonis",
+        "Berprestasi",
+        "Adaptif",
+        "Akuntabel",
+        "Kolaboratif"
+      ],
+      "answer": 1,
+      "explanation": "BerAKHLAK = Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif. \"Berprestasi\" adalah sikap yang baik, tetapi bukan salah satu nilai dasar BerAKHLAK.",
+      "trick": "Hafalkan dengan akronimnya: Ber-A-K-H-L-A-K → Berorientasi pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif. Soal \"BUKAN\" → cari opsi yang hurufnya tidak cocok."
+    },
+    {
+      "id": "twk-010",
+      "test": "TWK",
+      "subtopic": "integritas",
+      "prompt": "Anda mengetahui rekan satu bagian menggelembungkan biaya perjalanan dinas dengan kuitansi palsu. Ia juga sahabat Anda. Tindakan yang paling tepat adalah…",
+      "options": [
+        "Meminta bagian dari uang tersebut agar Anda tutup mulut",
+        "Menyebarkan informasi itu di grup pegawai agar ia malu",
+        "Melaporkannya ke media massa",
+        "Diam saja karena bukan urusan Anda",
+        "Mengingatkannya agar menghentikan perbuatan itu dan, jika tetap berlanjut, melaporkannya melalui saluran pengaduan resmi disertai bukti"
+      ],
+      "answer": 4,
+      "explanation": "Integritas menuntut keberanian menolak dan melaporkan kecurangan, tetapi lewat cara yang benar: saluran resmi (whistleblowing system/inspektorat) dengan bukti. Menyebarkan ke grup atau media bisa menjadi pencemaran nama baik dan tidak menyelesaikan masalah.",
+      "trick": "Urutan ideal soal pelanggaran rekan: INGATKAN → LAPOR LEWAT JALUR RESMI + BUKTI. Opsi diam, ikut menikmati, atau mempermalukan selalu salah."
+    },
+    {
+      "id": "twk-011",
+      "test": "TWK",
+      "subtopic": "integritas",
+      "prompt": "Seorang pegawai tetap mengerjakan tugasnya sesuai prosedur dan jam kerja walaupun atasannya sedang cuti dan tidak ada yang mengawasi. Sikap tersebut paling mencerminkan…",
+      "options": [
+        "Kolaborasi",
+        "Integritas",
+        "Kreativitas",
+        "Adaptabilitas",
+        "Loyalitas kepada atasan"
+      ],
+      "answer": 1,
+      "explanation": "Integritas adalah konsistensi antara nilai, ucapan, dan tindakan, termasuk saat tidak diawasi. Loyalitas kepada atasan tidak tepat karena ia bekerja baik bukan demi atasan, melainkan karena prinsip.",
+      "trick": "Frasa \"walaupun tidak ada yang mengawasi\" adalah penanda kuat soal INTEGRITAS."
+    },
+    {
+      "id": "twk-012",
+      "test": "TWK",
+      "subtopic": "integritas",
+      "prompt": "Seorang pegawai mengembalikan kelebihan uang perjalanan dinas yang ternyata salah transfer, padahal tidak ada yang menyadari kesalahan itu. Nilai antikorupsi yang paling menonjol dari tindakan tersebut adalah…",
+      "options": [
+        "Mandiri",
+        "Jujur",
+        "Sederhana",
+        "Berani",
+        "Kerja keras"
+      ],
+      "answer": 1,
+      "explanation": "Sembilan nilai antikorupsi KPK: jujur, peduli, mandiri, disiplin, tanggung jawab, kerja keras, sederhana, berani, adil. Mengembalikan uang yang bukan haknya walaupun tidak ketahuan adalah wujud paling jelas dari kejujuran.",
+      "trick": "Hafalkan 9 nilai antikorupsi dengan jembatan \"JUPEMADI TAGKER SEBEDIL\": JUjur, PEduli, MAndiri, DIsiplin, TAnggung jawab, Kerja keras, SEderhana, BErani, aDIL."
+    },
+    {
+      "id": "twk-013",
+      "test": "TWK",
+      "subtopic": "bela-negara",
+      "prompt": "\"Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.\" Ketentuan tersebut tercantum dalam UUD NRI 1945…",
+      "options": [
+        "Pasal 27 ayat (1)",
+        "Pasal 30 ayat (2)",
+        "Pasal 28",
+        "Pasal 27 ayat (3)",
+        "Pasal 31 ayat (1)"
+      ],
+      "answer": 3,
+      "explanation": "Pasal 27 ayat (3) mengatur hak dan kewajiban bela negara. Pasal 30 ayat (1) mengatur hak dan kewajiban ikut serta dalam usaha pertahanan dan keamanan negara; ayat (2) mengatur sistem pertahanan dan keamanan rakyat semesta. Pasal 27 ayat (1) = persamaan kedudukan dalam hukum dan pemerintahan.",
+      "trick": "Bedakan: \"PEMBELAAN negara\" → 27(3). \"Usaha PERTAHANAN DAN KEAMANAN\" → 30(1). Kata kerjanya yang menentukan pasal."
+    },
+    {
+      "id": "twk-014",
+      "test": "TWK",
+      "subtopic": "bela-negara",
+      "prompt": "Menurut UU Nomor 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara, berikut ini termasuk nilai dasar bela negara, KECUALI…",
+      "options": [
+        "Cinta tanah air",
+        "Sadar berbangsa dan bernegara",
+        "Wajib mengikuti pendidikan militer bagi seluruh warga negara",
+        "Rela berkorban untuk bangsa dan negara",
+        "Setia pada Pancasila sebagai ideologi negara"
+      ],
+      "answer": 2,
+      "explanation": "Nilai dasar bela negara ada lima: cinta tanah air; sadar berbangsa dan bernegara; setia pada Pancasila sebagai ideologi negara; rela berkorban untuk bangsa dan negara; serta memiliki kemampuan awal bela negara. Bela negara tidak identik dengan wajib militer.",
+      "trick": "Lima nilai dasar: CINTA – SADAR – SETIA – RELA – MAMPU. Opsi yang menyebut \"wajib militer\" atau \"angkat senjata\" untuk semua warga adalah pengecoh."
+    },
+    {
+      "id": "twk-015",
+      "test": "TWK",
+      "subtopic": "bela-negara",
+      "prompt": "Seorang lulusan teknik informatika membantu pemerintah desa mengamankan sistem informasi desa dari serangan siber secara sukarela. Tindakan tersebut merupakan…",
+      "options": [
+        "Kegiatan komersial yang tidak terkait bela negara",
+        "Kewajiban militer cadangan",
+        "Bentuk pertahanan militer",
+        "Bela negara nonfisik sesuai profesi dan keahlian",
+        "Bela negara fisik karena melindungi aset negara"
+      ],
+      "answer": 3,
+      "explanation": "Bela negara tidak hanya angkat senjata. Bela negara nonfisik dilakukan melalui pendidikan, profesi, dan keahlian, misalnya menjaga keamanan siber, membayar pajak, atau berprestasi untuk negara.",
+      "trick": "Jika tidak ada senjata/latihan militer → bela negara NONFISIK. Soal TWK sering mengaitkan bela negara dengan profesi peserta."
+    },
+    {
+      "id": "twk-016",
+      "test": "TWK",
+      "subtopic": "bela-negara",
+      "prompt": "Peredaran narkoba yang menyasar pelajar dan merusak generasi muda termasuk jenis ancaman…",
+      "options": [
+        "Nonmiliter",
+        "Militer",
+        "Agresi",
+        "Pemberontakan bersenjata",
+        "Militer bersenjata"
+      ],
+      "answer": 0,
+      "explanation": "Ancaman militer memakai kekuatan bersenjata (agresi, pemberontakan bersenjata, pelanggaran wilayah). Narkoba, pandemi, krisis ekonomi, dan paham radikal yang menyebar lewat ideologi termasuk ancaman nonmiliter karena tidak menggunakan kekuatan bersenjata.",
+      "trick": "Tanya: \"ada senjata/pasukan?\" Jika tidak → NONMILITER. Agresi dan pemberontakan bersenjata adalah contoh ancaman militer."
+    },
+    {
+      "id": "twk-017",
+      "test": "TWK",
+      "subtopic": "bela-negara",
+      "prompt": "Dalam sistem pertahanan dan keamanan rakyat semesta (sishankamrata) menurut Pasal 30 ayat (2) UUD NRI 1945, kedudukan rakyat adalah sebagai…",
+      "options": [
+        "Penanggung jawab utama keamanan",
+        "Kekuatan utama",
+        "Komponen cadangan wajib",
+        "Pelaksana operasi militer",
+        "Kekuatan pendukung"
+      ],
+      "answer": 4,
+      "explanation": "Pasal 30 ayat (2): usaha pertahanan dan keamanan negara dilaksanakan melalui sishankamrata oleh TNI dan Polri sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung.",
+      "trick": "TNI + POLRI = UTAMA, RAKYAT = PENDUKUNG. Jangan tertukar."
+    },
+    {
+      "id": "twk-018",
+      "test": "TWK",
+      "subtopic": "pilar-negara",
+      "prompt": "Pancasila sebagai dasar negara disahkan oleh PPKI pada tanggal…",
+      "options": [
+        "1 Juni 1945",
+        "17 Agustus 1945",
+        "18 Agustus 1945",
+        "22 Juni 1945",
+        "29 Mei 1945"
+      ],
+      "answer": 2,
+      "explanation": "18 Agustus 1945 PPKI mengesahkan UUD 1945 yang pembukaannya memuat Pancasila. 1 Juni 1945 = pidato Soekarno (Hari Lahir Pancasila). 22 Juni 1945 = Piagam Jakarta. 29 Mei 1945 = sidang pertama BPUPKI dimulai.",
+      "trick": "Disahkan = PPKI = 18 Agustus. Dirumuskan/dipidatokan = BPUPKI (29 Mei–1 Juni). Piagam Jakarta = 22 Juni."
+    },
+    {
+      "id": "twk-019",
+      "test": "TWK",
+      "subtopic": "pilar-negara",
+      "prompt": "Ketentuan \"Negara Indonesia adalah negara hukum\" terdapat dalam UUD NRI 1945…",
+      "options": [
+        "Pasal 1 ayat (3)",
+        "Pasal 1 ayat (2)",
+        "Pasal 1 ayat (1)",
+        "Pasal 27 ayat (1)",
+        "Pasal 28D ayat (1)"
+      ],
+      "answer": 0,
+      "explanation": "Pasal 1 ayat (1): Indonesia negara kesatuan berbentuk republik. Ayat (2): kedaulatan di tangan rakyat dan dilaksanakan menurut UUD. Ayat (3): Indonesia adalah negara hukum. Pasal ini penting untuk pelamar Kementerian Hukum.",
+      "trick": "Pasal 1: (1) BENTUK, (2) KEDAULATAN, (3) HUKUM. Urutannya bisa diingat \"Bentuk – Rakyat – Hukum\"."
+    },
+    {
+      "id": "twk-020",
+      "test": "TWK",
+      "subtopic": "pilar-negara",
+      "prompt": "Seorang warga mengajukan permohonan informasi tentang penggunaan anggaran desa, tetapi ditolak tanpa alasan yang jelas. Hak konstitusional warga tersebut untuk memperoleh informasi diatur dalam UUD NRI 1945…",
+      "options": [
+        "Pasal 28F",
+        "Pasal 28C ayat (1)",
+        "Pasal 28E ayat (3)",
+        "Pasal 28I ayat (2)",
+        "Pasal 31 ayat (1)"
+      ],
+      "answer": 0,
+      "explanation": "Pasal 28F: setiap orang berhak berkomunikasi dan memperoleh informasi, serta mencari, memperoleh, memiliki, menyimpan, mengolah, dan menyampaikan informasi. Pasal 28E ayat (3) = kebebasan berserikat, berkumpul, dan mengeluarkan pendapat. Pasal 28I ayat (2) = bebas dari perlakuan diskriminatif. Pasal 31 ayat (1) = hak pendidikan.",
+      "trick": "Hafalkan pasal HAM yang sering keluar: 28E(3) PENDAPAT, 28F INFORMASI, 28H(1) LINGKUNGAN/KESEHATAN, 28I(2) ANTI-DISKRIMINASI, 28J PEMBATASAN HAM."
+    },
+    {
+      "id": "twk-021",
+      "test": "TWK",
+      "subtopic": "pilar-negara",
+      "prompt": "Semboyan \"Bhinneka Tunggal Ika\" diambil dari kitab…",
+      "options": [
+        "Pararaton",
+        "Bharatayudha karya Mpu Sedah",
+        "Arjunawiwaha karya Mpu Kanwa",
+        "Sutasoma karya Mpu Tantular",
+        "Negarakertagama karya Mpu Prapanca"
+      ],
+      "answer": 3,
+      "explanation": "Bhinneka Tunggal Ika berasal dari kitab Sutasoma karya Mpu Tantular (era Majapahit). Negarakertagama karya Mpu Prapanca berisi kisah kejayaan Majapahit.",
+      "trick": "Pasangan yang sering tertukar: SUTASOMA–TANTULAR (Bhinneka), NEGARAKERTAGAMA–PRAPANCA (Majapahit). Ingat \"Tunggal–Tantular\" sama-sama berawalan T."
+    },
+    {
+      "id": "twk-022",
+      "test": "TWK",
+      "subtopic": "pilar-negara",
+      "prompt": "Sekelompok warga menilai sebuah undang-undang yang baru disahkan bertentangan dengan UUD NRI 1945. Upaya hukum yang tepat adalah mengajukan pengujian ke…",
+      "options": [
+        "Majelis Permusyawaratan Rakyat",
+        "Mahkamah Konstitusi",
+        "Komisi Yudisial",
+        "Mahkamah Agung",
+        "Dewan Perwakilan Rakyat"
+      ],
+      "answer": 1,
+      "explanation": "Pasal 24C UUD 1945: Mahkamah Konstitusi berwenang menguji undang-undang terhadap UUD. Mahkamah Agung (Pasal 24A) menguji peraturan di bawah undang-undang terhadap undang-undang. Komisi Yudisial berwenang terkait pengangkatan hakim agung dan menjaga kehormatan hakim.",
+      "trick": "UU vs UUD → MK. Peraturan di bawah UU (PP, Perpres, Perda) vs UU → MA. Jebakan favorit: Mahkamah Agung."
+    },
+    {
+      "id": "twk-023",
+      "test": "TWK",
+      "subtopic": "pilar-negara",
+      "prompt": "Warga sebuah RT berbeda pendapat tentang besaran iuran keamanan. Ketua RT lalu mengadakan rapat warga, mendengarkan semua usulan, dan mengambil keputusan bersama yang disepakati. Tindakan tersebut mencerminkan sila…",
+      "options": [
+        "Keempat",
+        "Kedua",
+        "Ketiga",
+        "Pertama",
+        "Kelima"
+      ],
+      "answer": 0,
+      "explanation": "Sila keempat: \"Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan\". Musyawarah untuk mencapai mufakat adalah butir utama sila ini.",
+      "trick": "Kata kunci per sila: 1 = ibadah/toleransi agama, 2 = kemanusiaan/HAM, 3 = persatuan, 4 = MUSYAWARAH/keputusan bersama, 5 = keadilan sosial/pemerataan."
+    },
+    {
+      "id": "twk-024",
+      "test": "TWK",
+      "subtopic": "pilar-negara",
+      "prompt": "\"Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.\" Ketentuan ini tercantum dalam UUD NRI 1945…",
+      "options": [
+        "Pasal 36A",
+        "Pasal 18 ayat (1)",
+        "Pasal 37 ayat (5)",
+        "Pasal 37 ayat (1)",
+        "Pasal 1 ayat (1)"
+      ],
+      "answer": 2,
+      "explanation": "Pasal 37 mengatur perubahan UUD. Ayat (5) menegaskan bentuk NKRI tidak dapat diubah. Pasal 1 ayat (1) menyatakan Indonesia negara kesatuan berbentuk republik, tetapi larangan perubahannya ada di Pasal 37 ayat (5).",
+      "trick": "Kata \"PERUBAHAN\" UUD → Pasal 37. Ayat terakhirnya (5) = NKRI final."
+    },
+    {
+      "id": "twk-025",
+      "test": "TWK",
+      "subtopic": "pilar-negara",
+      "prompt": "Lambang negara Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika diatur dalam UUD NRI 1945…",
+      "options": [
+        "Pasal 36B",
+        "Pasal 36A",
+        "Pasal 36C",
+        "Pasal 36",
+        "Pasal 35"
+      ],
+      "answer": 1,
+      "explanation": "Pasal 35 = bendera Sang Merah Putih. Pasal 36 = bahasa negara (bahasa Indonesia). Pasal 36A = lambang negara Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika. Pasal 36B = lagu kebangsaan Indonesia Raya. Pasal 36C = ketentuan lebih lanjut diatur dengan undang-undang.",
+      "trick": "Urutan 35–36C: BENDERA – BAHASA – LAMBANG – LAGU – UU. Ingat \"Be-Ba-La-La-U\"."
+    },
+    {
+      "id": "twk-026",
+      "test": "TWK",
+      "subtopic": "bahasa-indonesia",
+      "prompt": "Kalimat berikut yang efektif adalah…",
+      "options": [
+        "Agar supaya tertib, peserta harap antre.",
+        "Kami mengucapkan banyak terima kasih atas perhatiannya sekalian.",
+        "Peserta yang terlambat tidak diperkenankan masuk.",
+        "Para hadirin-hadirin dimohon untuk berdiri.",
+        "Bagi peserta yang terlambat tidak diperkenankan masuk."
+      ],
+      "answer": 2,
+      "explanation": "\"Para hadirin-hadirin\" = jamak ganda (para + pengulangan). \"Bagi peserta…\" membuat kalimat tidak bersubjek (kata depan di awal menghilangkan subjek). \"Agar supaya\" = mubazir (pilih salah satu). \"Perhatiannya sekalian\" tidak logis; seharusnya \"perhatian Saudara sekalian\".",
+      "trick": "Cek 4 penyakit kalimat: (1) pemborosan/kata bersinonim ganda, (2) jamak ganda, (3) kata depan di awal yang menghilangkan subjek, (4) logika kata. Opsi yang paling pendek dan lugas sering benar."
+    },
+    {
+      "id": "twk-027",
+      "test": "TWK",
+      "subtopic": "bahasa-indonesia",
+      "prompt": "Penulisan kata yang baku sesuai KBBI adalah…",
+      "options": [
+        "jadual",
+        "praktek",
+        "risiko",
+        "nasehat",
+        "apotik"
+      ],
+      "answer": 2,
+      "explanation": "Bentuk baku: risiko, apotek, nasihat, praktik, jadwal.",
+      "trick": "Hafalkan daftar kata baku yang sering keluar: apotek, nasihat, praktik, jadwal, risiko, kualitas, sistem, aktivitas, analisis, teknik, objek, izin, kuitansi, karier, ijazah."
+    },
+    {
+      "id": "twk-028",
+      "test": "TWK",
+      "subtopic": "bahasa-indonesia",
+      "prompt": "Penggunaan huruf kapital yang tepat terdapat pada kalimat…",
+      "options": [
+        "Umat Islam merayakan hari raya idulfitri.",
+        "Ia sedang belajar bahasa inggris.",
+        "Kami berangkat ke Jakarta pada hari Senin.",
+        "Rombongan menyusuri sungai Mahakam.",
+        "Presiden memberikan arahan kepada para Menteri."
+      ],
+      "answer": 2,
+      "explanation": "Nama hari ditulis kapital (Senin), tetapi kata \"hari\" tidak. Perbaikan lain: \"bahasa Inggris\", \"Sungai Mahakam\" (unsur geografi diikuti nama diri), \"para menteri\" (jabatan yang tidak diikuti nama orang/instansi tertentu), \"hari raya Idulfitri\".",
+      "trick": "Unsur nama diri (Inggris, Mahakam, Idulfitri, Senin) → kapital. Kata umum di depannya (bahasa, hari) → kecil, KECUALI unsur geografi yang menjadi bagian nama (Sungai, Gunung, Selat)."
+    },
+    {
+      "id": "twk-029",
+      "test": "TWK",
+      "subtopic": "bahasa-indonesia",
+      "prompt": "Penulisan kata depan dan awalan yang tepat terdapat pada kalimat…",
+      "options": [
+        "Kemana dokumen itu disimpan?",
+        "Dokumen itu lebih aman disimpan di lemari dari pada di meja.",
+        "Dokumen itu disimpan dilemari arsip.",
+        "Dokumen itu di simpan di lemari arsip.",
+        "Dokumen itu disimpan di lemari arsip."
+      ],
+      "answer": 4,
+      "explanation": "\"di-\" sebagai awalan (kata kerja pasif) ditulis serangkai: disimpan. \"di\" sebagai kata depan (menunjukkan tempat) ditulis terpisah: di lemari. \"Ke mana\" ditulis terpisah. \"Daripada\" ditulis serangkai.",
+      "trick": "Tes cepat: jika kata setelah \"di\" adalah TEMPAT → pisah. Jika bisa dibuat aktif (disimpan → menyimpan) → serangkai."
+    },
+    {
+      "id": "twk-030",
+      "test": "TWK",
+      "subtopic": "bahasa-indonesia",
+      "prompt": "Bacalah paragraf berikut.\n\n\"Transformasi digital pemerintahan bukan sekadar memindahkan formulir kertas ke layar. Proses bisnis harus disederhanakan, data antarinstansi harus dapat dibagipakaikan, dan pegawai perlu dibekali kompetensi digital. Tanpa ketiganya, aplikasi baru justru hanya menambah beban kerja.\"\n\nGagasan utama paragraf tersebut adalah…",
+      "options": [
+        "Transformasi digital pemerintahan menuntut perubahan proses, data, dan kompetensi pegawai, bukan sekadar digitalisasi formulir",
+        "Aplikasi baru selalu menambah beban kerja pegawai",
+        "Data antarinstansi pemerintah belum dapat dibagipakaikan",
+        "Formulir kertas harus segera dihapus dari instansi pemerintah",
+        "Pegawai pemerintah belum memiliki kompetensi digital"
+      ],
+      "answer": 0,
+      "explanation": "Kalimat pertama berisi gagasan umum (bukan sekadar memindahkan formulir), kalimat kedua merinci tiga syarat, kalimat ketiga menegaskan akibatnya. Gagasan utama harus mencakup seluruh isi paragraf. Opsi lain hanya mengambil sebagian detail atau menarik kesimpulan yang tidak dinyatakan.",
+      "trick": "Gagasan utama = kalimat yang MENCAKUP semua kalimat lain. Opsi yang hanya membahas satu detail, atau memakai kata mutlak seperti \"selalu\"/\"harus segera\", biasanya pengecoh."
+    }
+  ]
+}

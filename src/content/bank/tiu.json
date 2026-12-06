@@ -1,0 +1,577 @@
+{
+  "test": "TIU",
+  "title": "Bank Soal TIU",
+  "questions": [
+    {
+      "id": "tiu-001",
+      "test": "TIU",
+      "subtopic": "analogi",
+      "prompt": "DOKTER : STETOSKOP = … : …",
+      "options": [
+        "Koki : Restoran",
+        "Penulis : Buku",
+        "Petani : Cangkul",
+        "Guru : Murid",
+        "Pilot : Bandara"
+      ],
+      "answer": 2,
+      "explanation": "Hubungannya: profesi : alat kerja yang dipakainya. Dokter memakai stetoskop, petani memakai cangkul. Guru : murid = profesi : orang yang dilayani. Penulis : buku = profesi : hasil kerja. Pilot : bandara dan koki : restoran = profesi : tempat kerja.",
+      "trick": "Buat kalimat penghubung dari pasangan soal: \"Dokter BEKERJA MEMAKAI stetoskop.\" Lalu uji ke tiap opsi dengan kalimat yang sama. Hanya satu yang pas."
+    },
+    {
+      "id": "tiu-002",
+      "test": "TIU",
+      "subtopic": "analogi",
+      "prompt": "AIR : HAUS = … : …",
+      "options": [
+        "Bensin : Mobil",
+        "Pena : Tinta",
+        "Api : Panas",
+        "Makanan : Lapar",
+        "Obat : Apotek"
+      ],
+      "answer": 3,
+      "explanation": "Air menghilangkan haus, makanan menghilangkan lapar. Api menghasilkan panas (bukan menghilangkan). Obat : apotek = barang : tempat dijual. Bensin : mobil = bahan bakar : yang memakai. Pena : tinta = alat : isinya.",
+      "trick": "Kalimat penghubung: \"Air MENGHILANGKAN haus.\" Waspadai opsi yang hubungannya terbalik (menghasilkan, bukan menghilangkan)."
+    },
+    {
+      "id": "tiu-003",
+      "test": "TIU",
+      "subtopic": "analogi",
+      "prompt": "KAKI : SEPATU = … : …",
+      "options": [
+        "Tangan : Sarung tangan",
+        "Telinga : Suara",
+        "Kepala : Rambut",
+        "Badan : Kulit",
+        "Gigi : Mulut"
+      ],
+      "answer": 0,
+      "explanation": "Sepatu adalah benda yang dikenakan untuk menutupi/melindungi kaki; sarung tangan dikenakan untuk tangan. Rambut dan kulit adalah bagian tubuh itu sendiri, bukan benda yang dikenakan.",
+      "trick": "Bedakan \"benda yang DIPAKAI pada…\" dengan \"bagian DARI…\". Rambut adalah bagian dari kepala, bukan benda yang dipakai."
+    },
+    {
+      "id": "tiu-004",
+      "test": "TIU",
+      "subtopic": "analogi",
+      "prompt": "ULAT : KUPU-KUPU = … : …",
+      "options": [
+        "Ikan : Kolam",
+        "Sarang : Burung",
+        "Berudu : Katak",
+        "Kelelawar : Gua",
+        "Kepompong : Ulat"
+      ],
+      "answer": 2,
+      "explanation": "Ulat adalah tahap muda yang berkembang menjadi kupu-kupu; berudu (kecebong) berkembang menjadi katak. \"Kepompong : Ulat\" urutannya terbalik (ulat yang menjadi kepompong).",
+      "trick": "Perhatikan ARAH hubungan. Opsi dengan pasangan benar tapi urutan terbalik adalah jebakan favorit."
+    },
+    {
+      "id": "tiu-005",
+      "test": "TIU",
+      "subtopic": "silogisme",
+      "prompt": "Semua pegawai Kemenkum wajib mengikuti pelatihan.\nSebagian peserta pelatihan mendapat sertifikat.\nRani adalah pegawai Kemenkum.\n\nKesimpulan yang tepat adalah…",
+      "options": [
+        "Rani mengikuti pelatihan dan mendapat sertifikat",
+        "Rani bukan peserta pelatihan",
+        "Rani mengikuti pelatihan",
+        "Rani mendapat sertifikat",
+        "Rani tidak mendapat sertifikat"
+      ],
+      "answer": 2,
+      "explanation": "Dari premis 1 dan 3: Rani pegawai Kemenkum → Rani wajib (dan mengikuti) pelatihan. Premis 2 hanya \"sebagian\" peserta yang mendapat sertifikat, sehingga tidak bisa dipastikan Rani termasuk yang mendapat atau tidak.",
+      "trick": "Premis berisi \"SEBAGIAN\" tidak bisa dipakai untuk menyimpulkan sesuatu yang pasti tentang satu orang. Ambil hanya rantai yang memakai \"SEMUA\"."
+    },
+    {
+      "id": "tiu-006",
+      "test": "TIU",
+      "subtopic": "silogisme",
+      "prompt": "Jika hari hujan, maka jalan licin.\nJika jalan licin, maka banyak terjadi kecelakaan.\nHari ini tidak banyak terjadi kecelakaan.\n\nKesimpulan yang tepat adalah…",
+      "options": [
+        "Tidak dapat disimpulkan",
+        "Hari ini tidak hujan",
+        "Hari ini hujan tetapi jalan tidak licin",
+        "Hari ini jalan licin",
+        "Hari ini hujan"
+      ],
+      "answer": 1,
+      "explanation": "Rantai premis 1 dan 2 (silogisme hipotetis): jika hujan maka banyak kecelakaan. Premis 3 menyangkal akibatnya (tidak banyak kecelakaan), maka sebabnya juga disangkal (modus tollens): hari ini tidak hujan.",
+      "trick": "Pola p→q, q→r, ~r ⇒ ~p. Sambungkan rantai dulu (p→r), lalu: jika AKIBAT disangkal → SEBAB disangkal. Hati-hati: jika SEBAB disangkal, akibat TIDAK bisa disimpulkan."
+    },
+    {
+      "id": "tiu-007",
+      "test": "TIU",
+      "subtopic": "silogisme",
+      "prompt": "Semua pelari adalah atlet.\nTidak ada atlet yang merokok.\n\nKesimpulan yang tepat adalah…",
+      "options": [
+        "Sebagian pelari merokok",
+        "Semua yang tidak merokok adalah pelari",
+        "Semua atlet adalah pelari",
+        "Tidak ada pelari yang merokok",
+        "Tidak dapat disimpulkan"
+      ],
+      "answer": 3,
+      "explanation": "Pelari ⊂ atlet, dan himpunan atlet tidak beririsan dengan perokok. Maka himpunan pelari juga tidak beririsan dengan perokok: tidak ada pelari yang merokok. \"Semua atlet adalah pelari\" membalik premis secara keliru.",
+      "trick": "Gambar lingkaran (diagram Venn): lingkaran pelari di DALAM lingkaran atlet; lingkaran perokok TERPISAH dari atlet. Jawaban langsung terlihat."
+    },
+    {
+      "id": "tiu-008",
+      "test": "TIU",
+      "subtopic": "silogisme",
+      "prompt": "Rudi berangkat ke kantor naik bus atau kereta.\nHari ini Rudi tidak naik bus.\n\nKesimpulan yang tepat adalah…",
+      "options": [
+        "Hari ini Rudi naik bus dan kereta",
+        "Rudi tidak pernah naik bus",
+        "Tidak dapat disimpulkan",
+        "Hari ini Rudi naik kereta",
+        "Hari ini Rudi tidak ke kantor"
+      ],
+      "answer": 3,
+      "explanation": "Silogisme disjungtif: p atau q; bukan p ⇒ q. Karena Rudi tidak naik bus, ia naik kereta.",
+      "trick": "Pola \"A ATAU B\" + \"bukan A\" ⇒ pasti B. Jangan tambah informasi baru seperti \"tidak ke kantor\"."
+    },
+    {
+      "id": "tiu-009",
+      "test": "TIU",
+      "subtopic": "analitis",
+      "prompt": "Lima peserta P, Q, R, S, dan T mengantre.\n• Q berada di urutan ke-3.\n• P tepat di belakang Q.\n• R berada di depan S.\n• T tidak berada di urutan paling depan.\n\nSiapa yang berada di urutan pertama?",
+      "options": [
+        "R",
+        "Q",
+        "S",
+        "P",
+        "T"
+      ],
+      "answer": 0,
+      "explanation": "Q = 3, P = 4. Sisa posisi 1, 2, 5 untuk R, S, T. T tidak di posisi 1, sehingga posisi 1 diisi R atau S. Karena R di depan S, S tidak mungkin di posisi 1. Jadi posisi 1 = R (T dan S mengisi 2 dan 5 dalam salah satu dari dua kemungkinan, tetapi posisi 1 tetap R).",
+      "trick": "Isi dulu informasi PASTI (Q=3, P=4), baru gunakan larangan (T bukan 1) dan urutan relatif (R sebelum S). Gambar 5 kotak kosong, jangan dikerjakan di kepala."
+    },
+    {
+      "id": "tiu-010",
+      "test": "TIU",
+      "subtopic": "analitis",
+      "prompt": "Andi lebih tinggi daripada Budi. Cici lebih pendek daripada Budi. Dedi lebih tinggi daripada Andi. Eka lebih pendek daripada Cici.\n\nSiapakah yang menempati urutan ketiga tertinggi?",
+      "options": [
+        "Eka",
+        "Budi",
+        "Andi",
+        "Dedi",
+        "Cici"
+      ],
+      "answer": 1,
+      "explanation": "Urutan dari tertinggi: Dedi > Andi > Budi > Cici > Eka. Urutan ketiga = Budi.",
+      "trick": "Tulis inisial dalam satu garis dan sisipkan satu per satu: A>B, lalu C setelah B, D sebelum A, E setelah C."
+    },
+    {
+      "id": "tiu-011",
+      "test": "TIU",
+      "subtopic": "analitis",
+      "prompt": "Lima pegawai F, G, H, I, dan J piket Senin sampai Jumat, masing-masing satu hari.\n• H piket hari Rabu.\n• J piket hari Jumat.\n• F piket tepat sehari sebelum G.\n• I tidak piket hari Senin.\n\nSiapa yang piket hari Kamis?",
+      "options": [
+        "I",
+        "G",
+        "J",
+        "F",
+        "H"
+      ],
+      "answer": 0,
+      "explanation": "Hari tersisa: Senin, Selasa, Kamis untuk F, G, I. F–G harus berurutan; satu-satunya pasangan hari berurutan yang tersisa adalah Senin–Selasa (Kamis–Jumat tidak bisa karena Jumat milik J). Jadi F Senin, G Selasa, dan I Kamis (sesuai syarat I bukan Senin).",
+      "trick": "Syarat \"berurutan/tepat sebelum\" adalah kunci: cari pasangan slot kosong yang BERDAMPINGAN. Biasanya hanya ada satu."
+    },
+    {
+      "id": "tiu-012",
+      "test": "TIU",
+      "subtopic": "analitis",
+      "prompt": "Dari 40 pegawai, 25 orang menyukai kopi, 18 orang menyukai teh, dan 7 orang menyukai keduanya. Berapa pegawai yang tidak menyukai kopi maupun teh?",
+      "options": [
+        "3",
+        "2",
+        "7",
+        "5",
+        "4"
+      ],
+      "answer": 4,
+      "explanation": "Yang menyukai minimal salah satu = 25 + 18 − 7 = 36. Tidak menyukai keduanya = 40 − 36 = 4.",
+      "trick": "Rumus himpunan: n(A∪B) = n(A) + n(B) − n(A∩B). Lupa mengurangi irisan adalah kesalahan paling umum (hasilnya jadi −3, mustahil)."
+    },
+    {
+      "id": "tiu-013",
+      "test": "TIU",
+      "subtopic": "deret",
+      "prompt": "2, 5, 11, 23, 47, …",
+      "options": [
+        "96",
+        "98",
+        "95",
+        "94",
+        "92"
+      ],
+      "answer": 2,
+      "explanation": "Setiap suku = suku sebelumnya × 2 + 1. 47 × 2 + 1 = 95.",
+      "trick": "Cek selisih dulu: 3, 6, 12, 24 → selisihnya berlipat dua. Itu tanda pola \"×2 lalu ± konstanta\"."
+    },
+    {
+      "id": "tiu-014",
+      "test": "TIU",
+      "subtopic": "deret",
+      "prompt": "A, C, F, J, O, …",
+      "options": [
+        "S",
+        "T",
+        "V",
+        "W",
+        "U"
+      ],
+      "answer": 4,
+      "explanation": "Ubah huruf ke angka: A=1, C=3, F=6, J=10, O=15. Selisihnya 2, 3, 4, 5 → berikutnya +6 → 21 = U.",
+      "trick": "Hafalkan posisi huruf kunci: E=5, J=10, O=15, T=20, Y=25. Hitung maju/mundur dari huruf kunci terdekat supaya cepat."
+    },
+    {
+      "id": "tiu-015",
+      "test": "TIU",
+      "subtopic": "deret",
+      "prompt": "3, 4, 8, 17, 33, …",
+      "options": [
+        "62",
+        "65",
+        "58",
+        "49",
+        "54"
+      ],
+      "answer": 2,
+      "explanation": "Selisihnya 1, 4, 9, 16 = 1², 2², 3², 4². Berikutnya +5² = +25 → 33 + 25 = 58.",
+      "trick": "Jika selisih tidak tetap, cek apakah selisihnya bilangan kuadrat (1, 4, 9, 16, 25) atau kubik (1, 8, 27, 64)."
+    },
+    {
+      "id": "tiu-016",
+      "test": "TIU",
+      "subtopic": "deret",
+      "prompt": "4, 10, 8, 15, 12, 20, 16, …",
+      "options": [
+        "24",
+        "25",
+        "20",
+        "30",
+        "22"
+      ],
+      "answer": 1,
+      "explanation": "Ini dua deret yang berselang-seling. Suku ganjil: 4, 8, 12, 16 (+4). Suku genap: 10, 15, 20 (+5). Suku berikutnya adalah suku genap: 20 + 5 = 25.",
+      "trick": "Deret yang naik-turun tidak teratur hampir selalu deret SELANG-SELING. Pisahkan suku ganjil dan genap."
+    },
+    {
+      "id": "tiu-017",
+      "test": "TIU",
+      "subtopic": "deret",
+      "prompt": "1, 2, 6, 24, 120, …",
+      "options": [
+        "240",
+        "600",
+        "960",
+        "840",
+        "720"
+      ],
+      "answer": 4,
+      "explanation": "Polanya ×2, ×3, ×4, ×5, lalu ×6. 120 × 6 = 720 (bilangan faktorial).",
+      "trick": "Jika selisih membesar sangat cepat, cek RASIO (bagi suku dengan suku sebelumnya), bukan selisih."
+    },
+    {
+      "id": "tiu-018",
+      "test": "TIU",
+      "subtopic": "deret",
+      "prompt": "B, E, D, G, F, I, …",
+      "options": [
+        "G",
+        "H",
+        "J",
+        "L",
+        "K"
+      ],
+      "answer": 1,
+      "explanation": "Ubah ke angka: B=2, E=5, D=4, G=7, F=6, I=9. Polanya +3, −1, +3, −1, +3, lalu −1 → 9 − 1 = 8 = H.",
+      "trick": "Pola huruf maju-mundur → tulis angkanya dan cari dua operasi yang bergantian."
+    },
+    {
+      "id": "tiu-019",
+      "test": "TIU",
+      "subtopic": "aritmetika",
+      "prompt": "Harga sebuah laptop setelah mendapat diskon 20% adalah Rp6.400.000. Harga laptop sebelum diskon adalah…",
+      "options": [
+        "Rp8.400.000",
+        "Rp7.800.000",
+        "Rp7.680.000",
+        "Rp8.200.000",
+        "Rp8.000.000"
+      ],
+      "answer": 4,
+      "explanation": "Harga setelah diskon = 80% × harga awal. Harga awal = 6.400.000 ÷ 0,8 = 8.000.000.",
+      "trick": "JANGAN menambah 20% dari harga diskon (6.400.000 × 1,2 = 7.680.000, itu jebakan). Selalu bagi dengan persentase sisanya."
+    },
+    {
+      "id": "tiu-020",
+      "test": "TIU",
+      "subtopic": "aritmetika",
+      "prompt": "A dapat menyelesaikan suatu pekerjaan dalam 6 hari, sedangkan B dalam 12 hari. Jika mereka bekerja bersama, pekerjaan itu selesai dalam…",
+      "options": [
+        "5 hari",
+        "6 hari",
+        "4 hari",
+        "3 hari",
+        "9 hari"
+      ],
+      "answer": 2,
+      "explanation": "Per hari A menyelesaikan 1/6, B 1/12. Bersama: 1/6 + 1/12 = 3/12 = 1/4 pekerjaan per hari → selesai dalam 4 hari.",
+      "trick": "Rumus cepat dua orang: (a × b) ÷ (a + b) = (6 × 12) ÷ 18 = 4. Hasilnya pasti LEBIH KECIL dari waktu orang tercepat."
+    },
+    {
+      "id": "tiu-021",
+      "test": "TIU",
+      "subtopic": "aritmetika",
+      "prompt": "Seorang pedagang membeli 40 buku seharga Rp6.000 per buku. Sebanyak 30 buku dijual Rp8.000 per buku, dan sisanya dijual Rp5.000 per buku. Persentase keuntungannya adalah…",
+      "options": [
+        "15%",
+        "25%",
+        "18,5%",
+        "20%",
+        "20,8%"
+      ],
+      "answer": 4,
+      "explanation": "Modal = 40 × 6.000 = 240.000. Penjualan = 30 × 8.000 + 10 × 5.000 = 290.000. Untung = 50.000. Persentase = 50.000 ÷ 240.000 × 100% ≈ 20,8%.",
+      "trick": "Persentase untung/rugi SELALU dibagi MODAL (harga beli), bukan harga jual."
+    },
+    {
+      "id": "tiu-022",
+      "test": "TIU",
+      "subtopic": "aritmetika",
+      "prompt": "Budi berangkat pukul 07.15 mengendarai sepeda motor dengan kecepatan rata-rata 60 km/jam. Jarak yang ditempuh 45 km. Budi tiba pukul…",
+      "options": [
+        "08.30",
+        "07.45",
+        "08.05",
+        "08.00",
+        "08.15"
+      ],
+      "answer": 3,
+      "explanation": "Waktu = jarak ÷ kecepatan = 45 ÷ 60 = 0,75 jam = 45 menit. 07.15 + 45 menit = 08.00.",
+      "trick": "Kecepatan 60 km/jam = 1 km per menit. Jadi 45 km = 45 menit. Hafalkan konversi ini, sangat sering keluar."
+    },
+    {
+      "id": "tiu-023",
+      "test": "TIU",
+      "subtopic": "aritmetika",
+      "prompt": "Rata-rata nilai 5 peserta adalah 78. Setelah satu peserta baru bergabung, rata-ratanya menjadi 80. Nilai peserta baru tersebut adalah…",
+      "options": [
+        "90",
+        "92",
+        "80",
+        "88",
+        "82"
+      ],
+      "answer": 0,
+      "explanation": "Jumlah awal = 5 × 78 = 390. Jumlah baru = 6 × 80 = 480. Nilai peserta baru = 480 − 390 = 90.",
+      "trick": "Cara cepat: rata-rata naik 2 untuk 6 orang → peserta baru menyumbang 6 × 2 = 12 di atas rata-rata lama → 78 + 12 = 90."
+    },
+    {
+      "id": "tiu-024",
+      "test": "TIU",
+      "subtopic": "aritmetika",
+      "prompt": "0,25 × 48 + 3/4 × 16 − 15% × 40 = …",
+      "options": [
+        "16",
+        "20",
+        "12",
+        "18",
+        "24"
+      ],
+      "answer": 3,
+      "explanation": "0,25 × 48 = 12. 3/4 × 16 = 12. 15% × 40 = 6. Hasil = 12 + 12 − 6 = 18.",
+      "trick": "Ubah semua ke pecahan sederhana: 0,25 = 1/4, 15% = 3/20. Kalikan dengan angka yang mudah dibagi dulu."
+    },
+    {
+      "id": "tiu-025",
+      "test": "TIU",
+      "subtopic": "aritmetika",
+      "prompt": "Uang Rp2.000.000 ditabung dengan bunga tunggal 6% per tahun. Jumlah tabungan setelah 8 bulan adalah…",
+      "options": [
+        "Rp2.080.000",
+        "Rp2.120.000",
+        "Rp2.160.000",
+        "Rp2.096.000",
+        "Rp2.060.000"
+      ],
+      "answer": 0,
+      "explanation": "Bunga = 2.000.000 × 6% × 8/12 = 80.000. Total = 2.080.000.",
+      "trick": "Bunga tunggal = modal × persen per tahun × (bulan ÷ 12). Jebakan: lupa membagi 12 (hasilnya 2.960.000 atau 2.120.000 untuk satu tahun penuh)."
+    },
+    {
+      "id": "tiu-026",
+      "test": "TIU",
+      "subtopic": "perbandingan",
+      "prompt": "Perbandingan umur ayah dan anak saat ini 7 : 2. Lima tahun lagi perbandingannya menjadi 8 : 3. Jumlah umur mereka saat ini adalah…",
+      "options": [
+        "48 tahun",
+        "45 tahun",
+        "54 tahun",
+        "40 tahun",
+        "50 tahun"
+      ],
+      "answer": 1,
+      "explanation": "Misal ayah = 7k, anak = 2k. (7k + 5) ÷ (2k + 5) = 8/3 → 21k + 15 = 16k + 40 → k = 5. Ayah 35, anak 10, jumlah 45.",
+      "trick": "Cara cepat: coba opsi! Jumlah harus kelipatan 9 (7+2). Hanya 45 dan 54 yang memenuhi; uji 45 → 35 & 10 → 5 tahun lagi 40:15 = 8:3 ✓."
+    },
+    {
+      "id": "tiu-027",
+      "test": "TIU",
+      "subtopic": "perbandingan",
+      "prompt": "Suatu pekerjaan dapat diselesaikan 12 orang dalam 15 hari. Agar selesai dalam 10 hari, diperlukan tambahan pekerja sebanyak…",
+      "options": [
+        "8 orang",
+        "6 orang",
+        "4 orang",
+        "18 orang",
+        "10 orang"
+      ],
+      "answer": 1,
+      "explanation": "Perbandingan berbalik nilai: 12 × 15 = 180 orang-hari. Untuk 10 hari dibutuhkan 180 ÷ 10 = 18 orang. Tambahan = 18 − 12 = 6 orang.",
+      "trick": "Baca pertanyaan sampai habis: yang ditanya TAMBAHAN, bukan total. \"18 orang\" disediakan sebagai jebakan."
+    },
+    {
+      "id": "tiu-028",
+      "test": "TIU",
+      "subtopic": "perbandingan",
+      "prompt": "Jarak dua kota pada peta berskala 1 : 250.000 adalah 6 cm. Jarak sebenarnya adalah…",
+      "options": [
+        "150 km",
+        "60 km",
+        "1,5 km",
+        "15 km",
+        "25 km"
+      ],
+      "answer": 3,
+      "explanation": "Jarak sebenarnya = 6 × 250.000 = 1.500.000 cm = 15.000 m = 15 km.",
+      "trick": "Dari cm ke km, buang 5 nol. 250.000 cm = 2,5 km, jadi 6 cm di peta = 6 × 2,5 = 15 km."
+    },
+    {
+      "id": "tiu-029",
+      "test": "TIU",
+      "subtopic": "perbandingan",
+      "prompt": "Sejumlah uang dibagikan kepada A, B, dan C dengan perbandingan 2 : 3 : 5. Jika selisih bagian C dan A adalah Rp900.000, jumlah seluruh uang adalah…",
+      "options": [
+        "Rp9.000.000",
+        "Rp3.000.000",
+        "Rp2.700.000",
+        "Rp4.500.000",
+        "Rp1.800.000"
+      ],
+      "answer": 1,
+      "explanation": "Selisih C dan A = 5 − 2 = 3 bagian = 900.000 → 1 bagian = 300.000. Total = 2 + 3 + 5 = 10 bagian = 3.000.000.",
+      "trick": "Cari nilai SATU BAGIAN dulu dari informasi yang diketahui, lalu kalikan ke yang ditanya."
+    },
+    {
+      "id": "tiu-030",
+      "test": "TIU",
+      "subtopic": "figural",
+      "prompt": "Gambar mana yang tepat untuk mengisi tanda tanya?",
+      "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 80\" width=\"400\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(0 40 40)\"><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"20\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M28 32 L40 16 L52 32\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"84\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(45 120 40)\"><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"20\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M108 32 L120 16 L132 32\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"164\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(90 200 40)\"><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"20\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M188 32 L200 16 L212 32\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"244\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(135 280 40)\"><line x1=\"280\" y1=\"62\" x2=\"280\" y2=\"20\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M268 32 L280 16 L292 32\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"324\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><text x=\"360\" y=\"52\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"800\" fill=\"#1C64B8\" font-family=\"sans-serif\">?</text></svg>",
+      "options": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(90 40 40)\"><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"20\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M28 32 L40 16 L52 32\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(225 40 40)\"><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"20\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M28 32 L40 16 L52 32\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(180 40 40)\"><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"20\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M28 32 L40 16 L52 32\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(0 40 40)\"><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"20\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M28 32 L40 16 L52 32\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(270 40 40)\"><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"20\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M28 32 L40 16 L52 32\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>"
+      ],
+      "optionFigures": true,
+      "answer": 2,
+      "explanation": "Panah berputar 45° searah jarum jam pada setiap langkah: 0°, 45°, 90°, 135°, sehingga berikutnya 180° (menunjuk ke bawah).",
+      "trick": "Untuk soal rotasi, cek BESAR sudut dan ARAH putaran dari gambar 1 ke 2, lalu pastikan konsisten ke gambar 3 dan 4."
+    },
+    {
+      "id": "tiu-031",
+      "test": "TIU",
+      "subtopic": "figural",
+      "prompt": "Gambar mana yang tepat untuk mengisi tanda tanya?",
+      "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 80\" width=\"400\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><polygon points=\"40.0,14.0 62.5,53.0 17.5,53.0\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"84\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><polygon points=\"120.0,14.0 146.0,40.0 120.0,66.0 94.0,40.0\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"164\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><polygon points=\"200.0,14.0 224.7,32.0 215.3,61.0 184.7,61.0 175.3,32.0\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"244\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><polygon points=\"280.0,14.0 302.5,27.0 302.5,53.0 280.0,66.0 257.5,53.0 257.5,27.0\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"324\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><text x=\"360\" y=\"52\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"800\" fill=\"#1C64B8\" font-family=\"sans-serif\">?</text></svg>",
+      "options": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><polygon points=\"40.0,14.0 60.3,23.8 65.3,45.8 51.3,63.4 28.7,63.4 14.7,45.8 19.7,23.8\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><polygon points=\"40.0,14.0 58.4,21.6 66.0,40.0 58.4,58.4 40.0,66.0 21.6,58.4 14.0,40.0 21.6,21.6\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"40\" r=\"24\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"4\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><polygon points=\"40.0,14.0 62.5,27.0 62.5,53.0 40.0,66.0 17.5,53.0 17.5,27.0\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><polygon points=\"40.0,14.0 64.7,32.0 55.3,61.0 24.7,61.0 15.3,32.0\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>"
+      ],
+      "optionFigures": true,
+      "answer": 0,
+      "explanation": "Jumlah sisi bertambah satu: segitiga (3), segi empat (4), segi lima (5), segi enam (6), lalu segi tujuh (7).",
+      "trick": "Hitung atribut yang bisa dihitung: jumlah sisi, titik, garis, atau bagian berarsir. Perubahan +1 adalah pola paling umum."
+    },
+    {
+      "id": "tiu-032",
+      "test": "TIU",
+      "subtopic": "figural",
+      "prompt": "Gambar mana yang tepat untuk mengisi tanda tanya?",
+      "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 80\" width=\"400\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><rect x=\"16\" y=\"16\" width=\"24\" height=\"24\" fill=\"#1B2430\"/><rect x=\"16\" y=\"16\" width=\"48\" height=\"48\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"40\" y1=\"16\" x2=\"40\" y2=\"64\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"16\" y1=\"40\" x2=\"64\" y2=\"40\" stroke=\"#1B2430\" stroke-width=\"3\"/><rect x=\"84\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><rect x=\"120\" y=\"16\" width=\"24\" height=\"24\" fill=\"#1B2430\"/><rect x=\"96\" y=\"16\" width=\"48\" height=\"48\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"120\" y1=\"16\" x2=\"120\" y2=\"64\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"96\" y1=\"40\" x2=\"144\" y2=\"40\" stroke=\"#1B2430\" stroke-width=\"3\"/><rect x=\"164\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><rect x=\"200\" y=\"40\" width=\"24\" height=\"24\" fill=\"#1B2430\"/><rect x=\"176\" y=\"16\" width=\"48\" height=\"48\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"200\" y1=\"16\" x2=\"200\" y2=\"64\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"176\" y1=\"40\" x2=\"224\" y2=\"40\" stroke=\"#1B2430\" stroke-width=\"3\"/><rect x=\"244\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><rect x=\"256\" y=\"40\" width=\"24\" height=\"24\" fill=\"#1B2430\"/><rect x=\"256\" y=\"16\" width=\"48\" height=\"48\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"280\" y1=\"16\" x2=\"280\" y2=\"64\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"256\" y1=\"40\" x2=\"304\" y2=\"40\" stroke=\"#1B2430\" stroke-width=\"3\"/><rect x=\"324\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><text x=\"360\" y=\"52\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"800\" fill=\"#1C64B8\" font-family=\"sans-serif\">?</text></svg>",
+      "options": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><rect x=\"16\" y=\"16\" width=\"24\" height=\"24\" fill=\"#1B2430\"/><rect x=\"40\" y=\"40\" width=\"24\" height=\"24\" fill=\"#1B2430\"/><rect x=\"16\" y=\"16\" width=\"48\" height=\"48\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"40\" y1=\"16\" x2=\"40\" y2=\"64\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"16\" y1=\"40\" x2=\"64\" y2=\"40\" stroke=\"#1B2430\" stroke-width=\"3\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><rect x=\"16\" y=\"40\" width=\"24\" height=\"24\" fill=\"#1B2430\"/><rect x=\"16\" y=\"16\" width=\"48\" height=\"48\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"40\" y1=\"16\" x2=\"40\" y2=\"64\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"16\" y1=\"40\" x2=\"64\" y2=\"40\" stroke=\"#1B2430\" stroke-width=\"3\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><rect x=\"40\" y=\"40\" width=\"24\" height=\"24\" fill=\"#1B2430\"/><rect x=\"16\" y=\"16\" width=\"48\" height=\"48\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"40\" y1=\"16\" x2=\"40\" y2=\"64\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"16\" y1=\"40\" x2=\"64\" y2=\"40\" stroke=\"#1B2430\" stroke-width=\"3\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><rect x=\"40\" y=\"16\" width=\"24\" height=\"24\" fill=\"#1B2430\"/><rect x=\"16\" y=\"16\" width=\"48\" height=\"48\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"40\" y1=\"16\" x2=\"40\" y2=\"64\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"16\" y1=\"40\" x2=\"64\" y2=\"40\" stroke=\"#1B2430\" stroke-width=\"3\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><rect x=\"16\" y=\"16\" width=\"24\" height=\"24\" fill=\"#1B2430\"/><rect x=\"16\" y=\"16\" width=\"48\" height=\"48\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"40\" y1=\"16\" x2=\"40\" y2=\"64\" stroke=\"#1B2430\" stroke-width=\"3\"/><line x1=\"16\" y1=\"40\" x2=\"64\" y2=\"40\" stroke=\"#1B2430\" stroke-width=\"3\"/></svg>"
+      ],
+      "optionFigures": true,
+      "answer": 4,
+      "explanation": "Kotak berarsir berpindah searah jarum jam: kiri atas, kanan atas, kanan bawah, kiri bawah, lalu kembali ke kiri atas.",
+      "trick": "Ikuti satu elemen saja (kotak hitam) dan beri nomor posisinya. Pola perpindahan melingkar akan kembali ke posisi awal setelah 4 langkah."
+    },
+    {
+      "id": "tiu-033",
+      "test": "TIU",
+      "subtopic": "figural",
+      "prompt": "Perhatikan hubungan pasangan gambar pertama, lalu tentukan pasangan yang sesuai.\n\nLingkaran besar : lingkaran kecil = persegi besar : …",
+      "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 80\" width=\"200\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"40\" r=\"26\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"4\"/><text x=\"100\" y=\"50\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" font-family=\"sans-serif\">:</text><rect x=\"124\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"40\" r=\"13\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"4\"/></svg>",
+      "options": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><rect x=\"27\" y=\"27\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"4\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><polygon points=\"40,14 66,66 14,66\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"40\" r=\"13\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"4\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><rect x=\"14\" y=\"14\" width=\"52\" height=\"52\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"4\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><polygon points=\"40,27 53,53 27,53\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>"
+      ],
+      "optionFigures": true,
+      "answer": 0,
+      "explanation": "Pada pasangan pertama, bentuknya tetap (lingkaran) tetapi ukurannya mengecil. Maka persegi besar berpasangan dengan persegi kecil.",
+      "trick": "Analogi gambar: tentukan APA YANG BERUBAH (ukuran) dan APA YANG TETAP (bentuk). Terapkan perubahan yang sama, pertahankan yang tetap."
+    },
+    {
+      "id": "tiu-034",
+      "test": "TIU",
+      "subtopic": "figural",
+      "prompt": "Gambar mana yang BERBEDA dari yang lain?",
+      "options": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(0 40 40)\"><path d=\"M30 62 V18 H54 M30 38 H48\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(90 40 40)\"><path d=\"M30 62 V18 H54 M30 38 H48\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(270 40 40)\"><path d=\"M30 62 V18 H54 M30 38 H48\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(180 40 40)\"><path d=\"M30 62 V18 H54 M30 38 H48\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(90 40 40) translate(80 0) scale(-1 1)\"><path d=\"M30 62 V18 H54 M30 38 H48\" fill=\"none\" stroke=\"#1B2430\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>"
+      ],
+      "optionFigures": true,
+      "answer": 4,
+      "explanation": "Empat gambar adalah bentuk yang sama yang hanya diputar (0°, 90°, 180°, 270°). Satu gambar adalah hasil pencerminan, sehingga tidak bisa diperoleh dengan memutar.",
+      "trick": "Soal ketidaksamaan figural sering membedakan ROTASI vs CERMIN. Bayangkan memutar gambar: jika perlu \"dibalik\" agar sama, itulah yang berbeda."
+    },
+    {
+      "id": "tiu-035",
+      "test": "TIU",
+      "subtopic": "figural",
+      "prompt": "Gambar mana yang tepat untuk mengisi tanda tanya?",
+      "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 80\" width=\"400\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(0 40 40)\"><polygon points=\"40,16 62,60 18,60\" fill=\"#1B2430\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><rect x=\"84\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(90 120 40)\"><polygon points=\"120,16 142,60 98,60\" fill=\"#fff\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><rect x=\"164\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(180 200 40)\"><polygon points=\"200,16 222,60 178,60\" fill=\"#1B2430\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><rect x=\"244\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(270 280 40)\"><polygon points=\"280,16 302,60 258,60\" fill=\"#fff\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><rect x=\"324\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><text x=\"360\" y=\"52\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"800\" fill=\"#1C64B8\" font-family=\"sans-serif\">?</text></svg>",
+      "options": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(180 40 40)\"><polygon points=\"40,16 62,60 18,60\" fill=\"#1B2430\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(0 40 40)\"><polygon points=\"40,16 62,60 18,60\" fill=\"#fff\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(270 40 40)\"><polygon points=\"40,16 62,60 18,60\" fill=\"#1B2430\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(0 40 40)\"><polygon points=\"40,16 62,60 18,60\" fill=\"#1B2430\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#C9D2DC\" stroke-width=\"2\"/><g transform=\"rotate(90 40 40)\"><polygon points=\"40,16 62,60 18,60\" fill=\"#1B2430\" stroke=\"#1B2430\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>"
+      ],
+      "optionFigures": true,
+      "answer": 3,
+      "explanation": "Ada dua pola sekaligus: segitiga berputar 90° searah jarum jam (atas, kanan, bawah, kiri, lalu atas), dan warnanya bergantian hitam–putih (hitam, putih, hitam, putih, lalu hitam). Jawabannya segitiga hitam menghadap ke atas.",
+      "trick": "Jika satu pola menyisakan lebih dari satu opsi, cari pola KEDUA (warna, ukuran, posisi). Soal figural SKD sering memakai dua aturan sekaligus."
+    }
+  ]
+}

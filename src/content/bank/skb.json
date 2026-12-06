@@ -1,0 +1,486 @@
+{
+  "test": "SKB",
+  "title": "Bank Soal SKB Penata Kelola Informatika SPBE",
+  "questions": [
+    {
+      "id": "skb-001",
+      "test": "SKB",
+      "subtopic": "konsep-spbe",
+      "prompt": "Menurut Peraturan Presiden Nomor 95 Tahun 2018, Sistem Pemerintahan Berbasis Elektronik (SPBE) adalah…",
+      "options": [
+        "Sistem aplikasi terpadu yang dibangun oleh Kementerian Komunikasi untuk seluruh instansi",
+        "Program digitalisasi arsip pemerintahan",
+        "Penyelenggaraan pemerintahan yang memanfaatkan teknologi informasi dan komunikasi untuk memberikan layanan kepada pengguna SPBE",
+        "Jaringan komputer yang menghubungkan seluruh instansi pusat dan daerah",
+        "Kebijakan pengadaan perangkat TIK di instansi pemerintah"
+      ],
+      "answer": 2,
+      "explanation": "Perpres 95/2018 mendefinisikan SPBE sebagai penyelenggaraan pemerintahan yang memanfaatkan TIK untuk memberikan layanan kepada Pengguna SPBE. Jadi SPBE adalah cara menyelenggarakan pemerintahan, bukan satu aplikasi atau satu jaringan.",
+      "trick": "Definisi SPBE berpusat pada kata PENYELENGGARAAN PEMERINTAHAN + TIK + LAYANAN. Opsi yang menyempitkan SPBE menjadi satu aplikasi/jaringan/pengadaan adalah pengecoh."
+    },
+    {
+      "id": "skb-002",
+      "test": "SKB",
+      "subtopic": "konsep-spbe",
+      "prompt": "Berikut ini termasuk prinsip SPBE menurut Perpres 95/2018, KECUALI…",
+      "options": [
+        "Interoperabilitas",
+        "Sentralisasi",
+        "Keamanan",
+        "Efektivitas",
+        "Kesinambungan"
+      ],
+      "answer": 1,
+      "explanation": "Prinsip SPBE: efektivitas, keterpaduan, kesinambungan, efisiensi, akuntabilitas, interoperabilitas, dan keamanan. Sentralisasi bukan prinsip SPBE.",
+      "trick": "Hafalkan 7 prinsip: \"EKE-AIK\" → Efektivitas, Keterpaduan, Efisiensi, Akuntabilitas, Interoperabilitas, Kesinambungan, Keamanan."
+    },
+    {
+      "id": "skb-003",
+      "test": "SKB",
+      "subtopic": "konsep-spbe",
+      "prompt": "Dua aplikasi milik instansi berbeda dapat saling bertukar data secara otomatis melalui standar yang disepakati, sehingga pengguna tidak perlu menginput data yang sama dua kali. Prinsip SPBE yang paling tercermin adalah…",
+      "options": [
+        "Akuntabilitas",
+        "Kesinambungan",
+        "Efektivitas",
+        "Keamanan",
+        "Interoperabilitas"
+      ],
+      "answer": 4,
+      "explanation": "Interoperabilitas adalah koordinasi dan kolaborasi antarproses bisnis dan antarsistem elektronik dalam rangka pertukaran data, informasi, atau layanan SPBE.",
+      "trick": "Kata kunci \"BERTUKAR DATA antar-sistem\" = INTEROPERABILITAS."
+    },
+    {
+      "id": "skb-004",
+      "test": "SKB",
+      "subtopic": "tata-kelola",
+      "prompt": "Berikut ini merupakan unsur Tata Kelola SPBE menurut Perpres 95/2018, KECUALI…",
+      "options": [
+        "Arsitektur SPBE",
+        "Proses bisnis",
+        "Peta Rencana SPBE",
+        "Data dan informasi",
+        "Manajemen risiko SPBE"
+      ],
+      "answer": 4,
+      "explanation": "Unsur tata kelola SPBE: Rencana Induk SPBE Nasional, Arsitektur SPBE, Peta Rencana SPBE, rencana dan anggaran SPBE, proses bisnis, data dan informasi, infrastruktur SPBE, aplikasi SPBE, keamanan SPBE, dan layanan SPBE. Manajemen risiko termasuk unsur MANAJEMEN SPBE, bukan tata kelola.",
+      "trick": "Bedakan dua kelompok besar: TATA KELOLA = \"apa yang diatur\" (rencana, arsitektur, data, aplikasi, infrastruktur, layanan). MANAJEMEN = \"kata kerja manajemen\" (manajemen risiko, keamanan informasi, data, aset, SDM, pengetahuan, perubahan, layanan)."
+    },
+    {
+      "id": "skb-005",
+      "test": "SKB",
+      "subtopic": "tata-kelola",
+      "prompt": "Dokumen yang memberikan kerangka dasar yang mendeskripsikan integrasi proses bisnis, data dan informasi, infrastruktur, aplikasi, dan keamanan SPBE untuk menghasilkan layanan SPBE yang terintegrasi disebut…",
+      "options": [
+        "Rencana Induk SPBE Nasional",
+        "Standar Operasional Prosedur SPBE",
+        "Peta Rencana SPBE",
+        "Arsitektur SPBE",
+        "Indeks SPBE"
+      ],
+      "answer": 3,
+      "explanation": "Arsitektur SPBE adalah kerangka dasar yang mendeskripsikan integrasi proses bisnis, data dan informasi, infrastruktur SPBE, aplikasi SPBE, dan keamanan SPBE untuk menghasilkan layanan SPBE yang terintegrasi. Peta Rencana berisi langkah/program untuk mewujudkannya.",
+      "trick": "ARSITEKTUR = \"gambaran utuh bagaimana semua domain terintegrasi\". PETA RENCANA = \"langkah dan jadwal untuk mencapainya\"."
+    },
+    {
+      "id": "skb-006",
+      "test": "SKB",
+      "subtopic": "tata-kelola",
+      "prompt": "Infrastruktur SPBE nasional meliputi…",
+      "options": [
+        "Perangkat keras, perangkat lunak, dan sumber daya manusia",
+        "Pusat Data Nasional, Jaringan Intra Pemerintah, dan Sistem Penghubung Layanan Pemerintah",
+        "Pusat Data Nasional, aplikasi umum, dan aplikasi khusus",
+        "Data center instansi, email pemerintah, dan situs web resmi",
+        "Jaringan internet publik, cloud swasta, dan server instansi"
+      ],
+      "answer": 1,
+      "explanation": "Perpres 95/2018 menyebut infrastruktur SPBE nasional terdiri dari Pusat Data Nasional, Jaringan Intra Pemerintah, dan Sistem Penghubung Layanan Pemerintah.",
+      "trick": "Infrastruktur nasional = 3 komponen \"PUSAT DATA – JARINGAN – PENGHUBUNG\". Aplikasi umum/khusus adalah unsur APLIKASI, bukan infrastruktur."
+    },
+    {
+      "id": "skb-007",
+      "test": "SKB",
+      "subtopic": "tata-kelola",
+      "prompt": "Sebuah instansi ingin membangun pusat data baru, padahal Pusat Data Nasional sudah tersedia dan dapat dipakai. Menurut prinsip tata kelola SPBE, langkah yang paling tepat adalah…",
+      "options": [
+        "Menunda seluruh pengembangan aplikasi sampai pusat data baru selesai",
+        "Membangun pusat data sendiri agar data sepenuhnya dikendalikan instansi",
+        "Menyimpan data di server masing-masing unit kerja",
+        "Mengutamakan pemanfaatan Pusat Data Nasional sesuai ketentuan, dan membangun pusat data sendiri hanya bila memenuhi persyaratan dan mendapat pertimbangan dari kementerian terkait",
+        "Menyewa layanan cloud luar negeri karena lebih murah"
+      ],
+      "answer": 3,
+      "explanation": "Tata kelola SPBE mendorong keterpaduan dan efisiensi: infrastruktur yang sudah tersedia secara nasional diutamakan agar tidak terjadi duplikasi belanja TIK.",
+      "trick": "Soal \"membangun sendiri vs memakai yang nasional\" → jawaban hampir selalu MANFAATKAN YANG SUDAH ADA (berbagi pakai), dengan pengecualian sesuai ketentuan."
+    },
+    {
+      "id": "skb-008",
+      "test": "SKB",
+      "subtopic": "manajemen-spbe",
+      "prompt": "Berikut yang termasuk ruang lingkup Manajemen SPBE menurut Perpres 95/2018 adalah…",
+      "options": [
+        "Perencanaan, penganggaran, pengadaan, dan kepegawaian",
+        "Manajemen risiko, keamanan informasi, data, aset TIK, sumber daya manusia, pengetahuan, perubahan, dan layanan SPBE",
+        "Pusat data, jaringan intra pemerintah, dan sistem penghubung layanan",
+        "Audit infrastruktur, audit aplikasi, dan audit keamanan",
+        "Rencana induk, arsitektur, peta rencana, dan anggaran SPBE"
+      ],
+      "answer": 1,
+      "explanation": "Manajemen SPBE meliputi delapan manajemen: risiko, keamanan informasi, data, aset TIK, sumber daya manusia, pengetahuan, perubahan, dan layanan SPBE. Opsi lain adalah unsur tata kelola, infrastruktur, atau audit TIK.",
+      "trick": "Manajemen SPBE = 8 kata \"manajemen …\". Jembatan: \"RI-KA-DA-SET-SDM-PENG-UBAH-LAYAN\"."
+    },
+    {
+      "id": "skb-009",
+      "test": "SKB",
+      "subtopic": "manajemen-spbe",
+      "prompt": "Dalam manajemen risiko SPBE, urutan proses yang tepat setelah penetapan konteks adalah…",
+      "options": [
+        "Penanganan risiko → identifikasi risiko → analisis risiko → evaluasi risiko",
+        "Evaluasi risiko → identifikasi risiko → analisis risiko → penanganan risiko",
+        "Analisis risiko → identifikasi risiko → penanganan risiko → evaluasi risiko",
+        "Identifikasi risiko → analisis risiko → evaluasi risiko → penanganan risiko",
+        "Identifikasi risiko → penanganan risiko → analisis risiko → evaluasi risiko"
+      ],
+      "answer": 3,
+      "explanation": "Proses manajemen risiko (sejalan dengan ISO 31000): penetapan konteks, lalu penilaian risiko (identifikasi → analisis → evaluasi), kemudian penanganan risiko, disertai komunikasi/konsultasi serta pemantauan dan reviu.",
+      "trick": "Logikanya: KENALI (identifikasi) → UKUR (analisis kemungkinan & dampak) → BANDINGKAN dengan selera risiko (evaluasi) → TANGANI."
+    },
+    {
+      "id": "skb-010",
+      "test": "SKB",
+      "subtopic": "manajemen-spbe",
+      "prompt": "Sebuah aplikasi layanan memiliki risiko kebocoran data dengan kemungkinan tinggi dan dampak sangat besar. Instansi memutuskan menambah enkripsi, autentikasi dua faktor, dan pengujian keamanan berkala. Bentuk penanganan risiko tersebut adalah…",
+      "options": [
+        "Mengabaikan risiko",
+        "Menghindari risiko",
+        "Menerima risiko",
+        "Mitigasi (mengurangi risiko)",
+        "Mentransfer risiko"
+      ],
+      "answer": 3,
+      "explanation": "Menambah kontrol keamanan untuk menurunkan kemungkinan dan/atau dampak risiko adalah mitigasi. Menghindari = menghentikan aktivitas penyebab risiko. Mentransfer = mengalihkan ke pihak lain (misalnya asuransi/outsourcing). Menerima = tidak menambah tindakan.",
+      "trick": "Tambah KONTROL = MITIGASI. Hentikan kegiatan = HINDARI. Alihkan ke pihak ketiga = TRANSFER. Diam = TERIMA."
+    },
+    {
+      "id": "skb-011",
+      "test": "SKB",
+      "subtopic": "manajemen-spbe",
+      "prompt": "Instansi akan mengganti sistem persuratan manual dengan aplikasi elektronik. Banyak pegawai senior khawatir tidak mampu menggunakannya. Unsur manajemen SPBE yang paling relevan untuk mengatasi hal ini adalah…",
+      "options": [
+        "Manajemen layanan",
+        "Manajemen perubahan",
+        "Manajemen aset TIK",
+        "Manajemen data",
+        "Manajemen risiko"
+      ],
+      "answer": 1,
+      "explanation": "Manajemen perubahan bertujuan menjamin keberlangsungan dan meningkatkan kualitas layanan melalui pengendalian perubahan, termasuk menyiapkan orang (sosialisasi, pelatihan, pendampingan) agar perubahan diterima.",
+      "trick": "Masalah ORANG yang menolak/khawatir terhadap sistem baru → MANAJEMEN PERUBAHAN."
+    },
+    {
+      "id": "skb-012",
+      "test": "SKB",
+      "subtopic": "layanan-aplikasi",
+      "prompt": "Layanan SPBE menurut Perpres 95/2018 terdiri atas…",
+      "options": [
+        "Layanan administrasi pemerintahan berbasis elektronik dan layanan publik berbasis elektronik",
+        "Layanan daring dan layanan luring",
+        "Layanan aplikasi umum dan layanan aplikasi khusus",
+        "Layanan pusat dan layanan daerah",
+        "Layanan internal dan layanan eksternal"
+      ],
+      "answer": 0,
+      "explanation": "Layanan SPBE terdiri atas layanan administrasi pemerintahan berbasis elektronik (mendukung tata laksana internal: perencanaan, penganggaran, keuangan, pengadaan, kepegawaian, kearsipan, BMN, pengawasan, akuntabilitas kinerja) dan layanan publik berbasis elektronik (mendukung pelaksanaan pelayanan publik).",
+      "trick": "Dua jenis layanan: ADMINISTRASI PEMERINTAHAN (untuk internal) dan PUBLIK (untuk masyarakat)."
+    },
+    {
+      "id": "skb-013",
+      "test": "SKB",
+      "subtopic": "layanan-aplikasi",
+      "prompt": "Sebuah unit kerja membangun aplikasi web untuk pemesanan alat tulis kantor oleh pegawai, menggantikan formulir daring milik pihak ketiga. Aplikasi dilengkapi persetujuan atasan dan pembaruan stok otomatis. Dalam kerangka SPBE, aplikasi tersebut termasuk…",
+      "options": [
+        "Aplikasi umum yang mendukung layanan publik",
+        "Aplikasi khusus yang mendukung layanan publik",
+        "Aplikasi khusus yang mendukung layanan administrasi pemerintahan",
+        "Aplikasi umum yang mendukung layanan administrasi pemerintahan",
+        "Infrastruktur SPBE nasional"
+      ],
+      "answer": 2,
+      "explanation": "Aplikasi dibangun untuk kebutuhan khusus instansi sendiri → aplikasi khusus. Penggunanya pegawai dan mendukung pengelolaan barang persediaan/BMN → layanan administrasi pemerintahan, bukan layanan publik.",
+      "trick": "Dua pertanyaan: (1) dipakai bersama banyak instansi (umum) atau kebutuhan instansi sendiri (khusus)? (2) penggunanya pegawai (administrasi) atau masyarakat (publik)?"
+    },
+    {
+      "id": "skb-014",
+      "test": "SKB",
+      "subtopic": "layanan-aplikasi",
+      "prompt": "Aplikasi SPBE yang sama, standar, dan digunakan secara bagi pakai oleh instansi pusat dan/atau pemerintah daerah disebut…",
+      "options": [
+        "Aplikasi nasional prioritas",
+        "Aplikasi umum",
+        "Aplikasi terintegrasi",
+        "Aplikasi khusus",
+        "Aplikasi publik"
+      ],
+      "answer": 1,
+      "explanation": "Aplikasi umum adalah aplikasi SPBE yang sama, standar, dan digunakan secara bagi pakai oleh instansi pusat dan/atau pemerintah daerah. Aplikasi khusus dibangun untuk memenuhi kebutuhan khusus instansi tertentu yang tidak dipenuhi aplikasi umum.",
+      "trick": "Kata kunci \"SAMA, STANDAR, BAGI PAKAI\" = APLIKASI UMUM."
+    },
+    {
+      "id": "skb-015",
+      "test": "SKB",
+      "subtopic": "layanan-aplikasi",
+      "prompt": "Sebuah instansi berencana membangun aplikasi persuratan elektronik sendiri, padahal sudah tersedia aplikasi umum di bidang kearsipan dinamis yang ditetapkan pemerintah. Sikap yang paling sesuai dengan kebijakan SPBE adalah…",
+      "options": [
+        "Menggunakan aplikasi umum dan aplikasi buatan sendiri secara paralel untuk fungsi yang sama",
+        "Menggunakan aplikasi umum yang tersedia dan hanya mengembangkan aplikasi khusus untuk kebutuhan yang tidak dipenuhi aplikasi umum",
+        "Membangun aplikasi sendiri dan menghentikan aplikasi umum",
+        "Tetap membangun aplikasi sendiri agar sesuai selera instansi",
+        "Menyerahkan pembangunan aplikasi kepada vendor tanpa perencanaan"
+      ],
+      "answer": 1,
+      "explanation": "Prinsip SPBE mendorong penggunaan aplikasi umum dan mencegah duplikasi. Aplikasi khusus dibangun hanya untuk kebutuhan khusus yang tidak tersedia di aplikasi umum. Contoh aplikasi umum bidang kearsipan dinamis adalah SRIKANDI.",
+      "trick": "DUPLIKASI aplikasi dengan fungsi sama = PEMBOROSAN. Jawaban: pakai aplikasi UMUM, bangun KHUSUS hanya untuk celah kebutuhan."
+    },
+    {
+      "id": "skb-016",
+      "test": "SKB",
+      "subtopic": "layanan-aplikasi",
+      "prompt": "Peraturan Presiden Nomor 82 Tahun 2023 terutama berisi tentang…",
+      "options": [
+        "Percepatan transformasi digital dan keterpaduan layanan digital nasional",
+        "Pembentukan Badan Siber dan Sandi Negara",
+        "Satu Data Indonesia",
+        "Arsitektur SPBE Nasional",
+        "Pelindungan data pribadi"
+      ],
+      "answer": 0,
+      "explanation": "Perpres 82/2023 mengatur percepatan transformasi digital dan keterpaduan layanan digital nasional, termasuk penetapan layanan digital prioritas agar layanan pemerintah semakin terpadu.",
+      "trick": "Peta regulasi: 95/2018 SPBE, 39/2019 Satu Data, 132/2022 Arsitektur SPBE Nasional, 82/2023 Transformasi digital & keterpaduan layanan, UU 27/2022 PDP."
+    },
+    {
+      "id": "skb-017",
+      "test": "SKB",
+      "subtopic": "data",
+      "prompt": "Prinsip Satu Data Indonesia menurut Perpres 39/2019 adalah…",
+      "options": [
+        "Perencanaan, pengumpulan, pemeriksaan, dan penyebarluasan",
+        "Big data, kecerdasan buatan, dan komputasi awan",
+        "Keterbukaan, akuntabilitas, efektivitas, dan efisiensi",
+        "Kerahasiaan, keutuhan, ketersediaan, dan keaslian",
+        "Standar data, metadata, interoperabilitas data, serta kode referensi dan/atau data induk"
+      ],
+      "answer": 4,
+      "explanation": "Empat prinsip Satu Data Indonesia: (1) memenuhi standar data, (2) memiliki metadata, (3) memenuhi kaidah interoperabilitas data, dan (4) menggunakan kode referensi dan/atau data induk. \"Perencanaan, pengumpulan, pemeriksaan, penyebarluasan\" adalah tahapan penyelenggaraannya.",
+      "trick": "Prinsip SDI: \"STANDAR – META – INTEROP – KODE REFERENSI\". Jangan tertukar dengan tahapan penyelenggaraan SDI atau aspek keamanan."
+    },
+    {
+      "id": "skb-018",
+      "test": "SKB",
+      "subtopic": "data",
+      "prompt": "Dalam penyelenggaraan Satu Data Indonesia, unit pada instansi yang melaksanakan kegiatan pengumpulan, pemeriksaan, dan pengelolaan data yang disampaikan oleh produsen data, serta menyebarluaskan data, disebut…",
+      "options": [
+        "Walidata",
+        "Forum Satu Data",
+        "Produsen data",
+        "Pembina data",
+        "Pengguna data"
+      ],
+      "answer": 0,
+      "explanation": "Produsen data = penghasil data. Walidata = mengumpulkan, memeriksa, mengelola, dan menyebarluaskan data dari produsen data. Pembina data = menetapkan standar dan membina (misalnya BPS untuk data statistik, BIG untuk data geospasial).",
+      "trick": "Alur data SDI: PRODUSEN (menghasilkan) → WALIDATA (mengelola & menyebarkan) → PENGGUNA. PEMBINA berada di atas, menetapkan standar."
+    },
+    {
+      "id": "skb-019",
+      "test": "SKB",
+      "subtopic": "data",
+      "prompt": "Data pegawai di aplikasi kepegawaian menulis unit kerja dengan format yang berbeda-beda (\"Bag. Umum\", \"Bagian Umum\", \"BAG UMUM\"), sehingga laporan sulit direkap. Solusi yang paling tepat adalah…",
+      "options": [
+        "Membuat aplikasi baru khusus untuk rekap",
+        "Merapikan data secara manual setiap akhir bulan",
+        "Menetapkan kode referensi/data induk unit kerja dan memakai pilihan (dropdown) dari tabel referensi tersebut",
+        "Meminta setiap operator mengetik dengan lebih teliti",
+        "Menghapus kolom unit kerja dari aplikasi"
+      ],
+      "answer": 2,
+      "explanation": "Masalah konsistensi data diselesaikan dari sumbernya dengan kode referensi/data induk dan validasi input. Ini juga sejalan dengan prinsip Satu Data Indonesia.",
+      "trick": "Data tidak konsisten → solusi SISTEMIK di sumber (kode referensi + validasi input), bukan perbaikan manual berulang."
+    },
+    {
+      "id": "skb-020",
+      "test": "SKB",
+      "subtopic": "data",
+      "prompt": "Dalam basis data relasional, tabel \"pegawai\" memiliki kolom \"nip\" yang nilainya unik untuk setiap pegawai dan dipakai sebagai acuan tabel lain. Kolom \"nip\" berfungsi sebagai…",
+      "options": [
+        "Primary key",
+        "Index sekunder",
+        "Atribut turunan",
+        "View",
+        "Foreign key"
+      ],
+      "answer": 0,
+      "explanation": "Primary key mengidentifikasi setiap baris secara unik. Jika kolom \"nip\" muncul di tabel lain (misalnya tabel \"presensi\") untuk merujuk ke tabel pegawai, di tabel lain itu ia berperan sebagai foreign key.",
+      "trick": "UNIK di tabelnya sendiri = PRIMARY KEY. Merujuk ke tabel LAIN = FOREIGN KEY."
+    },
+    {
+      "id": "skb-021",
+      "test": "SKB",
+      "subtopic": "keamanan",
+      "prompt": "Keamanan SPBE menurut Perpres 95/2018 mencakup penjaminan aspek berikut, KECUALI…",
+      "options": [
+        "Kenirsangkalan",
+        "Ketersediaan",
+        "Keutuhan",
+        "Kerahasiaan",
+        "Kecepatan"
+      ],
+      "answer": 4,
+      "explanation": "Keamanan SPBE mencakup penjaminan kerahasiaan, keutuhan, ketersediaan, keaslian, dan kenirsangkalan (nonrepudiation). Kecepatan adalah aspek kinerja, bukan keamanan.",
+      "trick": "Lima aspek keamanan SPBE: CIA (Confidentiality, Integrity, Availability) + keaslian (authenticity) + kenirsangkalan (non-repudiation)."
+    },
+    {
+      "id": "skb-022",
+      "test": "SKB",
+      "subtopic": "keamanan",
+      "prompt": "Seorang pegawai tidak bisa menyangkal bahwa ia telah menyetujui sebuah dokumen karena persetujuan tersebut dibubuhkan dengan tanda tangan elektronik tersertifikasi. Aspek keamanan yang terpenuhi adalah…",
+      "options": [
+        "Keutuhan (integrity)",
+        "Kerahasiaan (confidentiality)",
+        "Kecepatan (performance)",
+        "Kenirsangkalan (non-repudiation)",
+        "Ketersediaan (availability)"
+      ],
+      "answer": 3,
+      "explanation": "Kenirsangkalan menjamin pihak yang melakukan suatu tindakan (mengirim/menyetujui) tidak dapat menyangkalnya. Tanda tangan elektronik tersertifikasi adalah contoh mekanisme utamanya.",
+      "trick": "\"TIDAK BISA MENYANGKAL\" = NIRSANGKAL. \"Data tidak berubah\" = KEUTUHAN. \"Hanya yang berhak bisa membaca\" = KERAHASIAAN. \"Bisa diakses saat dibutuhkan\" = KETERSEDIAAN."
+    },
+    {
+      "id": "skb-023",
+      "test": "SKB",
+      "subtopic": "keamanan",
+      "prompt": "Penyerang memasukkan teks ' OR '1'='1 pada kolom login sebuah aplikasi sehingga berhasil masuk tanpa kata sandi yang benar. Jenis serangan dan pencegahan utamanya adalah…",
+      "options": [
+        "DDoS, dicegah dengan menambah bandwidth",
+        "Cross-site scripting, dicegah dengan antivirus",
+        "Phishing, dicegah dengan pelatihan kesadaran keamanan",
+        "Brute force, dicegah dengan memperpanjang sesi login",
+        "SQL injection, dicegah dengan parameterized query/prepared statement dan validasi input"
+      ],
+      "answer": 4,
+      "explanation": "Input tersebut mengubah logika query SQL (kondisi selalu benar) → SQL injection. Pencegahan utamanya parameterized query/prepared statement, validasi input, dan prinsip hak akses minimum pada akun basis data.",
+      "trick": "Tanda kutip + OR 1=1 di form = SQL INJECTION. Solusi baku: PREPARED STATEMENT."
+    },
+    {
+      "id": "skb-024",
+      "test": "SKB",
+      "subtopic": "keamanan",
+      "prompt": "Menurut UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi, yang termasuk data pribadi yang bersifat spesifik adalah…",
+      "options": [
+        "Nama lengkap dan jenis kelamin",
+        "Nama lengkap dan nomor telepon",
+        "Data kesehatan dan data biometrik",
+        "Status perkawinan",
+        "Kewarganegaraan dan agama"
+      ],
+      "answer": 2,
+      "explanation": "Data pribadi spesifik antara lain: data dan informasi kesehatan, data biometrik, data genetika, catatan kejahatan, data anak, data keuangan pribadi, dan data lain sesuai ketentuan. Nama lengkap, jenis kelamin, kewarganegaraan, agama, dan status perkawinan termasuk data pribadi yang bersifat umum.",
+      "trick": "Data SPESIFIK = yang dampaknya besar bila bocor: KESEHATAN, BIOMETRIK, GENETIKA, KEJAHATAN, ANAK, KEUANGAN. Perhatikan: agama termasuk data UMUM dalam UU PDP."
+    },
+    {
+      "id": "skb-025",
+      "test": "SKB",
+      "subtopic": "keamanan",
+      "prompt": "Menurut UU PDP, jika terjadi kegagalan pelindungan data pribadi, pengendali data pribadi wajib menyampaikan pemberitahuan tertulis kepada subjek data dan lembaga paling lambat…",
+      "options": [
+        "1 × 24 jam",
+        "14 hari kerja",
+        "3 × 24 jam",
+        "7 hari kerja",
+        "30 hari kerja"
+      ],
+      "answer": 2,
+      "explanation": "UU 27/2022 mewajibkan pemberitahuan tertulis paling lambat 3 × 24 jam kepada subjek data pribadi dan lembaga apabila terjadi kegagalan pelindungan data pribadi.",
+      "trick": "Kebocoran data → lapor dalam 3 × 24 JAM. Bedakan dengan gratifikasi → 30 HARI KERJA."
+    },
+    {
+      "id": "skb-026",
+      "test": "SKB",
+      "subtopic": "evaluasi",
+      "prompt": "Hasil evaluasi SPBE sebuah instansi memperoleh indeks 3,8. Berdasarkan PermenPANRB Nomor 59 Tahun 2020, predikat instansi tersebut adalah…",
+      "options": [
+        "Baik",
+        "Cukup",
+        "Memuaskan",
+        "Kurang",
+        "Sangat Baik"
+      ],
+      "answer": 4,
+      "explanation": "Predikat Indeks SPBE: Memuaskan 4,2–5,0; Sangat Baik 3,5–<4,2; Baik 2,6–<3,5; Cukup 1,8–<2,6; Kurang <1,8. Indeks 3,8 berada pada rentang Sangat Baik.",
+      "trick": "Hafalkan batas bawah: 4,2 MEMUASKAN – 3,5 SANGAT BAIK – 2,6 BAIK – 1,8 CUKUP. Jembatan: \"42-35-26-18\"."
+    },
+    {
+      "id": "skb-027",
+      "test": "SKB",
+      "subtopic": "evaluasi",
+      "prompt": "Domain yang dinilai dalam evaluasi SPBE menurut PermenPANRB 59/2020 adalah…",
+      "options": [
+        "Kebijakan internal SPBE, tata kelola SPBE, manajemen SPBE, dan layanan SPBE",
+        "Perencanaan, pelaksanaan, pemantauan, dan evaluasi",
+        "Sumber daya manusia, anggaran, sarana, dan prasarana",
+        "Layanan publik, layanan administrasi, dan layanan internal",
+        "Infrastruktur, aplikasi, data, dan keamanan"
+      ],
+      "answer": 0,
+      "explanation": "Evaluasi SPBE menilai empat domain: kebijakan internal SPBE, tata kelola SPBE, manajemen SPBE, dan layanan SPBE, yang dirinci ke dalam aspek dan indikator.",
+      "trick": "Empat domain evaluasi: KEBIJAKAN – TATA KELOLA – MANAJEMEN – LAYANAN."
+    },
+    {
+      "id": "skb-028",
+      "test": "SKB",
+      "subtopic": "tata-kelola-ti",
+      "prompt": "Kerangka kerja yang secara khusus berfokus pada tata kelola dan manajemen TI perusahaan/organisasi, termasuk penyelarasan TI dengan tujuan organisasi, adalah…",
+      "options": [
+        "TOGAF",
+        "ITIL",
+        "ISO 9001",
+        "COBIT",
+        "Scrum"
+      ],
+      "answer": 3,
+      "explanation": "COBIT adalah kerangka tata kelola dan manajemen TI. TOGAF adalah kerangka arsitektur enterprise. ITIL berfokus pada manajemen layanan TI. Scrum adalah kerangka pengembangan agile. ISO 9001 adalah standar manajemen mutu umum.",
+      "trick": "COBIT = GOVERNANCE TI. TOGAF = ARSITEKTUR. ITIL = LAYANAN TI. SCRUM = PENGEMBANGAN. ISO 27001 = KEAMANAN INFORMASI."
+    },
+    {
+      "id": "skb-029",
+      "test": "SKB",
+      "subtopic": "tata-kelola-ti",
+      "prompt": "Dalam metode pengembangan Scrum, pertemuan singkat harian tim untuk menyinkronkan pekerjaan disebut…",
+      "options": [
+        "Daily scrum",
+        "Sprint review",
+        "Sprint retrospective",
+        "Sprint planning",
+        "Backlog refinement"
+      ],
+      "answer": 0,
+      "explanation": "Daily scrum adalah pertemuan singkat setiap hari (umumnya ±15 menit). Sprint planning di awal sprint, sprint review untuk memeriksa hasil di akhir sprint, retrospective untuk evaluasi cara kerja tim.",
+      "trick": "Urutan event Scrum: PLANNING → DAILY (setiap hari) → REVIEW (hasil) → RETROSPECTIVE (cara kerja)."
+    },
+    {
+      "id": "skb-030",
+      "test": "SKB",
+      "subtopic": "kemenkum",
+      "prompt": "Berdasarkan pengumuman seleksi CPNS Kementerian Hukum Tahun Anggaran 2026, unit berikut termasuk unit kerja di lingkungan Kementerian Hukum, KECUALI…",
+      "options": [
+        "Direktorat Jenderal Administrasi Hukum Umum",
+        "Direktorat Jenderal Kekayaan Intelektual",
+        "Direktorat Jenderal Imigrasi",
+        "Badan Strategi Kebijakan Hukum",
+        "Badan Pembinaan Hukum Nasional"
+      ],
+      "answer": 2,
+      "explanation": "Unit kerja Kementerian Hukum dalam pengumuman: Sekretariat Jenderal, Inspektorat Jenderal, Ditjen Peraturan Perundang-undangan, Ditjen Kekayaan Intelektual, Ditjen AHU, BPHN, Badan Strategi Kebijakan Hukum, BPSDM Hukum, Kantor Wilayah, dan Balai Pelatihan Hukum. Imigrasi kini berada di kementerian terpisah (Kementerian Imigrasi dan Pemasyarakatan) setelah pemisahan Kemenkumham.",
+      "trick": "Setelah Kemenkumham dipecah: HUKUM (perundang-undangan, AHU, KI, BPHN), HAM, serta IMIGRASI & PEMASYARAKATAN di kementerian berbeda."
+    }
+  ]
+}
