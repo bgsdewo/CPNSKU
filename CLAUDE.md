@@ -35,7 +35,7 @@ Disimpan di `src/lib/rules.ts`.
 ## Tech stack
 
 React 18 + Vite 5 + TypeScript, Tailwind 3, Zustand (persist ke IndexedDB), React Router (HashRouter),
-zod (skema konten), lucide-react (ikon), vite-plugin-pwa, Vitest. Hosting: GitHub Pages (`.github/workflows/deploy.yml`, `base: './'`).
+zod (skema konten), lucide-react (ikon), vite-plugin-pwa, Vitest. Hosting: GitHub Pages (`.github/workflows/deploy.yml`, `base: './'`), live di https://bgsdewo.github.io/CPNSKU/ — otomatis deploy setiap push ke `main`.
 Warna: biru utama `#1C64B8`, hijau `#2F9E44` (dijawab/benar), kuning `#F59F00` (ragu-ragu), merah `#E03131`. Font Nunito.
 
 ## Perintah
@@ -66,7 +66,7 @@ src/
     schema.ts       zod: Question, Bank, Paket
     subtopics.json  label subtopik per tes
     bank/           twk.json, tiu.json, tkp.json, skb.json
-    paket/          skd-01.json (110 soal), skb-01.json (30 soal, 27 menit)
+    paket/          skd-01.json, skd-02.json (110 soal), skb-01.json (30 soal, 27 menit)
     index.ts        memuat semua bank & paket (import.meta.glob)
   lib/  rules.ts, scoring.ts, mistakes.ts, format.ts, storage.ts
 scripts/validate-content.ts
@@ -96,11 +96,12 @@ scripts/validate-content.ts
 - [x] Repo dibuat & tersambung, commit pertama README di `main`.
 - [x] Scaffold Vite/React/TS/Tailwind/PWA + workflow GitHub Pages.
 - [x] Mesin CAT, penilaian, cek ambang batas, evaluasi, pembahasan + trik, latihan per topik, buku kesalahan, riwayat + grafik.
-- [x] Bank soal: TWK 60, TIU 70 (10 figural SVG), TKP 90, SKB 30 → Try Out SKD 01 & 02 + SKB Mini 01.
 - [x] Cek tampilan di HP (screenshot 390px): footer ujian muat, meta kartu paket rapi, ikon hapus di riwayat, Esc menutup modal.
-- [ ] Aktifkan GitHub Pages (Settings → Pages → Source: GitHub Actions) — harus manual oleh pemilik repo (API Pages tidak bisa diakses dari sesi Claude). Workflow deploy jalan saat push ke `main`.
 - [x] Try Out SKD 02 (twk-031–060, tiu-036–070 termasuk 4 figural, tkp-046–090) → `paket/skd-02.json`.
-- [ ] Tambah paket SKD 03 (id lanjut: twk-061, tiu-071, tkp-091). Catatan: di TKP usahakan opsi terbaik tidak selalu yang terpanjang.
+- [x] Bank soal: TWK 60, TIU 70 (10 figural SVG), TKP 90, SKB 30 → Try Out SKD 01 & 02 + SKB Mini 01 (250 soal).
+- [x] GitHub Pages aktif (Source: GitHub Actions), deploy sukses → https://bgsdewo.github.io/CPNSKU/
+- [ ] **Jeda dulu (permintaan pengguna): konten cukup sampai Try Out 02.** Lanjut hanya bila pengguna bilang "lanjut".
+- [ ] Tambah paket SKD 03 (id lanjut: twk-061, tiu-071, tkp-091). Catatan: di TKP usahakan opsi terbaik tidak selalu yang terpanjang (banyak soal tkp-001–090 masih begitu; boleh dirapikan tanpa mengganti id).
 - [ ] Perbanyak SKB SPBE sampai paket penuh 100 soal / 90 menit (Perpres 95/2018, Perpres 132/2022 Arsitektur SPBE Nasional, PermenPANRB 59/2020 evaluasi, PermenPANRB 5/2020 manajemen risiko, Perpres 39/2019 SDI, Perpres 82/2023, UU 27/2022 PDP, COBIT/ITIL/TOGAF, keamanan, basis data, Kemenkum).
 - [ ] Ide berikutnya: mode tanpa timer, acak urutan soal/opsi per percobaan, ekspor/impor riwayat (JSON).
 
@@ -111,6 +112,10 @@ scripts/validate-content.ts
 - Berkas administrasi sudah dipahami: Berkas 1 = transkrip + sertifikat BAN-PT kampus + LAM INFOKOM prodi (1 PDF ≤2000 KB); Berkas 2 = surat lamaran & pernyataan dari tombol "Unduh Surat", meterai Rp10.000 (≤1000 KB).
 
 ## Konvensi kerja
+
+- Branch kerja Claude: `claude/...`; pengguna sudah setuju agar hasil di-merge (fast-forward) ke `main` supaya langsung online.
+- Sesi Claude cloud tidak bisa membuka API Pages maupun situs github.io (diblokir proxy); cek status deploy lewat `gh api repos/bgsdewo/cpnsku/actions/runs`.
+- Soal baru ditulis lewat skrip Python sementara (acak opsi, sebar jawaban merata A–E, cek pembahasan tidak menyebut huruf opsi); yang di-commit hanya JSON-nya.
 
 - Commit kecil, pesan commit bahasa Inggris. Jalankan `npm run validate:content`, `lint`, `test`, `build` sebelum commit.
 - Komponen function component + hooks, file `PascalCase.tsx`.
