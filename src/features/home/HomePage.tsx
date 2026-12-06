@@ -48,10 +48,11 @@ export function HomePage() {
                 <div className="flex-1">
                   <div className="font-extrabold">{p.title}</div>
                   <div className="text-sm text-muted">{p.description}</div>
-                  <div className="mt-1 flex items-center gap-1 text-xs font-bold text-muted">
-                    <Clock size={14} /> {p.questionIds.length} {S.home.questions} · {p.minutes} {S.home.minutes}
-                    <span className="mx-1">·</span>
-                    {b === null ? S.home.notYet : `${S.home.bestScore}: ${b}`}
+                  <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs font-bold text-muted">
+                    <span className="flex items-center gap-1 whitespace-nowrap">
+                      <Clock size={14} /> {p.questionIds.length} {S.home.questions} · {p.minutes} {S.home.minutes}
+                    </span>
+                    <span className="whitespace-nowrap">{b === null ? S.home.notYet : `${S.home.bestScore}: ${b}`}</span>
                   </div>
                 </div>
                 <Button onClick={() => startPaket(p)} className="shrink-0">

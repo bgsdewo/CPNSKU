@@ -132,22 +132,22 @@ export function ExamPage() {
 
       <footer className="pb-safe border-t border-line bg-white">
         <div className="mx-auto grid max-w-xl grid-cols-3 gap-2 p-3">
-          <Button variant="secondary" disabled={s.index === 0} onClick={() => goto(s.index - 1)} className="px-2">
+          <Button variant="secondary" disabled={s.index === 0} onClick={() => goto(s.index - 1)} className="px-1 text-[15px]">
             <span className="flex items-center justify-center gap-1">
-              <ChevronLeft size={18} /> {S.exam.prev}
+              <ChevronLeft size={18} className="hidden shrink-0 min-[420px]:block" /> {S.exam.prev}
             </span>
           </Button>
-          <Button variant="flag" onClick={toggleFlag} className="px-2">
+          <Button variant="flag" onClick={toggleFlag} className="px-1 text-[15px]">
             {s.flags[s.index] ? S.exam.unflag : S.exam.flag}
           </Button>
           {s.index < n - 1 ? (
-            <Button onClick={() => goto(s.index + 1)} className="px-2">
+            <Button onClick={() => goto(s.index + 1)} className="px-1 text-[15px]">
               <span className="flex items-center justify-center gap-1">
-                {S.exam.next} <ChevronRight size={18} />
+                {S.exam.next} <ChevronRight size={18} className="hidden shrink-0 min-[420px]:block" />
               </span>
             </Button>
           ) : (
-            <Button variant="ok" onClick={() => setConfirm(true)} className="px-2">
+            <Button variant="ok" onClick={() => setConfirm(true)} className="px-1 text-[15px]">
               {S.exam.finish}
             </Button>
           )}

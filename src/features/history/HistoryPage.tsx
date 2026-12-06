@@ -1,4 +1,4 @@
-import { ChevronRight } from 'lucide-react';
+import { ChevronRight, Trash2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useStore, type Result } from '../../app/store';
 import { S } from '../../app/strings';
@@ -62,8 +62,8 @@ export function HistoryPage() {
         {results.map((r) => {
           const v = r.kind === 'skd' ? skdVerdict(r.summary) : null;
           return (
-            <Card key={r.id} className="flex items-center gap-2">
-              <Link to={`/hasil/${r.id}`} className="flex flex-1 items-center gap-3">
+            <Card key={r.id} className="flex items-center gap-1 py-3 pr-1">
+              <Link to={`/hasil/${r.id}`} className="flex min-w-0 flex-1 items-center gap-3">
                 <span className="rounded-lg bg-brand-light px-2 py-1 text-xs font-black text-brand">
                   {S.kinds[r.kind]}
                 </span>
@@ -82,10 +82,11 @@ export function HistoryPage() {
                 <ChevronRight size={18} className="text-muted" />
               </Link>
               <button
-                className="min-h-[44px] px-2 text-xs font-bold text-wrong"
+                aria-label={S.history.del}
+                className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-wrong active:bg-wrong/10"
                 onClick={() => window.confirm(`${S.history.del}?`) && deleteResult(r.id)}
               >
-                {S.history.del}
+                <Trash2 size={18} />
               </button>
             </Card>
           );
